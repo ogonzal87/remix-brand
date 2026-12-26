@@ -4,6 +4,8 @@ const $ = (s) => document.querySelector(s),
 const make = (tag, cls = '') => Object.assign(document.createElement(tag), { className: cls });
 const clone = (o) => structuredClone(o);
 const paths = {
+  image: 'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2zM3 17l6-6 5 5 3-3 4 4M16 7a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3',
+  edit: 'M3 21l5-1L21 7l-4-4L4 16zM14 6l4 4',
   undo: 'M9 5 3 11l6 6M3 11h10q7 0 7 8',
   redo: 'm15 5 6 6-6 6m6-6H11q-7 0-7 8',
   export: 'M4 14v5q0 2 2 2h12q2 0 2-2v-5M12 15V3m-5 5 5-5 5 5',
@@ -71,6 +73,14 @@ const toast = (msg) => {
 const limit = (v, a = 0, b = 100) => Math.max(a, Math.min(b, v));
 const pinless = (d) => ({ ...d, pins: {} });
 const artAt = (d, i) => d.pins[i] || d;
+// A pin is a local copy. In focus the controls address that copy, on the board the shared mix.
+const working = () => artAt(current, focusIndex);
+function setWorking(d) {
+  if (current.pins[focusIndex]) current.pins[focusIndex] = pinless(d);
+  else current = d;
+}
+const routeOf = (d) => d.study?.directions[d.study.selected];
+const initialValues = (d) => defaultLevels(routeOf(d) || preset(d.style));
 const photosOf = (d) =>
   [...d.photos, ...Object.values(d.pins).flatMap((p) => p.photos)].filter(Boolean);
 const warm = async (d) => Promise.all(photosOf(d).map(loadImage));
@@ -133,15 +143,21 @@ window.addEventListener('keydown', (ev) => {
 });
 function startPreset(i) {
   edit(() => {
-    const { pins, photos } = current;
-    current = { ...preset(i), pins, photos };
+    const { pins, photos } = working();
+    setWorking({ ...preset(i), pins, photos });
   });
 }
-$('#reset').onclick = () => startPreset(current.style);
+$('#reset').onclick = () => {
+  const d = working();
+  if (d.study) edit(() => setWorking(variation(d, d.study.selected)));
+  else startPreset(d.style);
+};
 $('#cycle').onclick = () =>
   edit(() => {
-    const n = themes.findIndex((th) => th.join() === current.palette.join());
-    current.palette = themes[(n + 1) % themes.length].slice();
+    const d = working();
+    const palettes = d.study ? [...d.study.directions.map(r => r.palette), ...themes] : themes;
+    const n = palettes.findIndex(th => th.join() === d.palette.join());
+    d.palette = palettes[(n + 1) % palettes.length].slice();
   });
 const thumbnails = styles.map((name, i) => {
   const b = button(name, null, () => startPreset(i));
@@ -150,6 +166,7 @@ const thumbnails = styles.map((name, i) => {
   $('#presets').append(b);
   return thumb;
 });
+// Reuse dial nodes to preserve pointer capture and focus while values change.
 const ranges = knobs.map(([name, detail], i) => {
   const el = make('div', 'dial');
   el.tabIndex = 0;
@@ -181,17 +198,32 @@ const ranges = knobs.map(([name, detail], i) => {
     marks = Array.from(el.querySelectorAll('line')),
     readout = el.querySelector('.reading');
   function draw() {
-    const v = current.values[i];
+    const options = controlsFor(working());
+    el.hidden = !options[i];
+    if (el.hidden) return;
+    const [label, hint] = options[i];
+    el.querySelector('.label').firstChild.nodeValue = label + ' ';
+    el.title = hint + ' · Double-click to reset';
+    el.setAttribute('aria-label', label);
+    el.setAttribute('aria-description', hint + '. Drag, or use the arrow keys.');
+    const v = working().values[i];
     el.setAttribute('aria-valuenow', v);
     knob.style.setProperty('--angle', -135 + 2.7 * v + 'deg');
     readout.textContent = String(v).padStart(2, '0');
     marks.forEach((line, n) => line.setAttribute('stroke', n / 40 <= v / 100 ? '#fa5827' : '#c2c3c0'));
   }
   function value(n) {
-    current.values[i] = limit(Math.round(n));
+    working().values[i] = limit(Math.round(n));
     draw();
     paintSoon();
   }
+  function explain() {
+    if (routeOf(working())?.dials) $('.instruction').textContent = controlsFor(working())[i][1];
+  }
+  el.onpointerenter = el.onfocus = explain;
+  el.onpointerleave = el.onblur = () => {
+    if (!drag) controlHint();
+  };
   el.onpointerdown = (ev) => {
     if (drag || ev.button !== 0) return;
     ev.preventDefault();
@@ -207,6 +239,7 @@ const ranges = knobs.map(([name, detail], i) => {
       x: ev.clientX,
       y: ev.clientY,
       old: clone(current),
+      start: working().values[i],
       cx,
       cy,
       angle:
@@ -225,7 +258,7 @@ const ranges = knobs.map(([name, detail], i) => {
     } else {
       const dx = ev.clientX - drag.x,
         dy = drag.y - ev.clientY;
-      value(drag.old.values[i] + (Math.abs(dx) > Math.abs(dy) ? dx : dy) / (ev.shiftKey ? 5 : 1.35));
+      value(drag.start + (Math.abs(dx) > Math.abs(dy) ? dx : dy) / (ev.shiftKey ? 5 : 1.35));
     }
   };
   el.onlostpointercapture =
@@ -238,7 +271,7 @@ const ranges = knobs.map(([name, detail], i) => {
         drag = null;
         track(old);
       };
-  el.ondblclick = () => edit(() => value(preset(current.style).values[i]));
+  el.ondblclick = () => edit(() => value(initialValues(working())[i]));
   el.onkeydown = (ev) => {
     const n = {
       ArrowUp: 1,
@@ -252,7 +285,7 @@ const ranges = knobs.map(([name, detail], i) => {
     }[ev.key];
     if (n) {
       ev.preventDefault();
-      edit(() => value(current.values[i] + n * (ev.shiftKey ? 5 : 1)));
+      edit(() => value(working().values[i] + n * (ev.shiftKey ? 5 : 1)));
     }
   };
   $('#controls').append(el);
@@ -266,7 +299,7 @@ const swatches = ['Ink', 'Paper', 'Accent', 'Midtone', 'Tint'].map((name, i) => 
   let start;
   picker.oninput = () => {
     start ??= clone(current);
-    current.palette[i] = picker.value;
+    working().palette[i] = picker.value;
     holder.style.background = picker.value;
     paintSoon();
   };
@@ -279,8 +312,8 @@ const swatches = ['Ink', 'Paper', 'Accent', 'Midtone', 'Tint'].map((name, i) => 
   holder.append(picker);
   $('#colors').append(holder);
   return () => {
-    holder.title = name + ' · ' + current.palette[i];
-    picker.value = current.palette[i];
+    holder.title = name + ' · ' + working().palette[i];
+    picker.value = working().palette[i];
     holder.style.background = picker.value;
   };
 });
@@ -327,13 +360,13 @@ async function replace(file, i) {
     img.close();
     const url = c.toDataURL('image/jpeg', 0.91);
     await loadImage(url);
-    edit(() => (current.photos[i] = url));
-    toast('Updated unpinned artwork');
+    edit(() => (working().photos[i] = url));
+    toast('Photo updated');
   } catch {
     toast('Couldn’t load this photo. Try another file.');
   }
 }
-$('#restore').onclick = () => edit(() => (current.photos = [null, null, null]));
+$('#restore').onclick = () => edit(() => (working().photos = [null, null, null]));
 
 // The viewport moves the artboards together. Individual posters stay editable.
 const viewport = $('#viewport'),
@@ -429,7 +462,7 @@ function togglePin(i) {
   });
   toast(
     current.pins[i]
-      ? 'Pinned · this asset will stay as it is'
+      ? 'Pinned · refine this asset separately'
       : 'Unpinned · using the current direction',
   );
 }
@@ -459,17 +492,19 @@ function refresh() {
   ranges.forEach((fn) => fn());
   swatches.forEach((fn) => fn());
   photoButtons.forEach((b, i) => {
-    const url = current.photos[i] || SAMPLE.photos[i];
+    const url = working().photos[i] || SAMPLE.photos[i];
     const img = b.querySelector('img');
     if (img.getAttribute('src') !== url) img.src = url;
   });
-  $('#restore').hidden = !current.photos.some(Boolean);
+  $('#restore').hidden = !working().photos.some(Boolean);
   assets.forEach(({ pin }, i) => {
     pin.setAttribute('aria-pressed', !!current.pins[i]);
     pin.title = (current.pins[i] ? 'Unpin ' : 'Pin ') + formats[i][0];
     pin.setAttribute('aria-label', pin.title);
   });
-  thumbnails.forEach((el, i) => el.parentElement.setAttribute('aria-pressed', i === current.style));
+  thumbnails.forEach((el, i) =>
+    el.parentElement.setAttribute('aria-pressed', !working().study && i === working().style));
+  refreshStudy(working());
   $('#undo').disabled = !past.length;
   $('#redo').disabled = !future.length;
   $('#count').textContent = saved.length || '';
@@ -532,8 +567,12 @@ function download(blob, name) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }
-function png(c, name) {
-  c.toBlob((blob) => download(blob, 'Postpetal-' + name + '.png'), 'image/png');
+function brandFile(d) {
+  return d.study?.brand.replace(/[^a-z0-9_-]+/gi, '-').slice(0, 36) || 'Postpetal';
+}
+function png(c, name, d = working()) {
+  const filename = brandFile(d) + '-' + name + '.png';
+  c.toBlob((blob) => blob ? download(blob, filename) : toast('PNG export failed.'), 'image/png');
 }
 // A closer look leaves the controls available. The seventh format uses the same mix.
 let focusIndex = -1;
@@ -552,7 +591,24 @@ const saveArt = button(
   'outlined',
 );
 const lock = button('Pin asset', 'pin', () => togglePin(focusIndex), 'outlined');
-focusBar.append(back, lock, saveArt);
+const editCopyButton = button('Edit text', 'edit', () => editCopy(), 'outlined');
+const promote = button('Use as direction', 'wand', () => {
+  edit(() => {
+    const { pins } = current;
+    const source = pins[focusIndex];
+    // A pin may predate copy edits on other formats. Keep those when promoting its design.
+    if (source.study && source.study.brand === current.study?.brand &&
+        JSON.stringify(source.study.directions) === JSON.stringify(current.study.directions)) {
+      source.study.copy = current.study.copy.map((row, i) =>
+        i === focusIndex ? source.study.copy[i] : row);
+    }
+    delete pins[focusIndex];
+    current = { ...source, pins };
+  });
+  focusAsset(-1);
+  toast('Applied to all unpinned assets');
+}, 'primary');
+focusBar.append(back, editCopyButton, lock, promote, saveArt);
 const focusName = make('span'),
   switcher = make('nav', 'switcher');
 function stepFocus(step) {
@@ -573,9 +629,12 @@ $('#work').append(focusPanel);
 function updateLock() {
   const held = !!current.pins[focusIndex];
   lock.hidden = focusIndex === 6;
+  promote.hidden = !held;
+  editCopyButton.hidden = !working().study;
   lock.innerHTML = icon('pin') + (held ? 'Unpin' : 'Pin');
   lock.setAttribute('aria-pressed', held);
-  lock.title = held ? 'Unpin to follow the dials' : 'Hold this asset while the others change';
+  lock.title = held ? 'Unpin and discard local changes' : 'Pin to edit this asset separately';
+  lock.setAttribute('aria-label', lock.title);
 }
 function focusAsset(i) {
   const old = focusIndex;
@@ -591,7 +650,7 @@ function focusAsset(i) {
     updateLock();
     if (old === -1) back.focus({ preventScroll: true });
   }
-  paintSoon();
+  refresh();
 }
 $('#seventh').onclick = () => focusAsset(6);
 window.addEventListener('keydown', (ev) => {
@@ -608,7 +667,7 @@ $('#save').onclick = () => {
     title = make('input');
   title.type = 'text';
   title.maxLength = 52;
-  title.value = styles[current.style] + ' ' + (saved.length + 1);
+  title.value = (routeOf(current)?.name || styles[current.style]) + ' ' + (saved.length + 1);
   title.required = true;
   title.setAttribute('aria-label', 'Direction name');
   const row = make('div', 'actions'),
@@ -683,69 +742,146 @@ function library() {
   actions(button('Import direction', 'file', () => $('#dataFile').click(), 'outlined'));
 }
 $('#saved').onclick = library;
-$('#compare').onclick = () => {
-  modal('Compare directions');
-  const grid = make('div', 'compareGrid');
-  inside.append(grid);
-  const choices = [
+function dialNames(d) {
+  const labels = make('div', 'dial-names');
+  for (const [label, hint] of controlsFor(d)) {
+    const tag = make('span');
+    tag.textContent = label;
+    tag.title = hint;
+    labels.append(tag);
+  }
+  return labels;
+}
+
+function comparisonChoices() {
+  const directions = current.study?.directions;
+  const earlier = directions && past.slice().reverse().find(d => d.study &&
+    JSON.stringify(d.study.directions) !== JSON.stringify(directions));
+  const options = [
     ['Current mix', current],
-    ...saved.map((s) => [s.name, s.direction]),
+    ...(directions || []).map((route, i) => [route.name, variation(current, i)]),
+    ...(earlier ? [['Previous reference · ' + routeOf(earlier).name, earlier]] : []),
+    ...saved.map(s => [s.name, s.direction]),
     ...styles.map((n, i) => [n, { ...preset(i), photos: current.photos, pins: current.pins }]),
   ];
-  let subject = -1;
-  const views = [0, 1].map((side) => {
-    const pane = make('div'),
-      select = make('select');
+  const second = earlier ? directions.length + 1 :
+    directions ? ((current.study.selected + 1) % directions.length) + 1 :
+    saved.length && JSON.stringify(saved[0].direction) !== JSON.stringify(current) ?
+      1 : saved.length + 1 + ((current.style + 1) % 3);
+  return { options, second };
+}
+
+// These are recorded runs through the same model and renderer, separate from the user's work.
+async function compareReferences() {
+  try {
+    const response = await fetch('/examples.json');
+    if (!response.ok) throw Error();
+    const studies = (await response.json()).map(study => ({ ...study, selected: 0 }));
+    if (studies.length !== 2 || !studies.every(validStudy)) throw Error();
+    compare(studies);
+  } catch {
+    toast('Cannot open the example studies. Restart the local launcher and reload.');
+  }
+}
+
+function compare(studies = null) {
+  const demo = !!studies;
+  modal(demo ? 'Compare references' : 'Compare directions');
+  const grid = make('div', 'compareGrid' + (demo ? ' examples' : ''));
+  const { options, second } = comparisonChoices();
+  const stacked = matchMedia('(max-width:780px)').matches;
+  const choices = demo ? studies.map(study => study.directions.map((route, i) =>
+    [route.name, variation({ ...preset(0), study }, i)])) : [options, options];
+  let subject = demo && stacked ? 1 : -1;
+  const matchBox = make('label', 'match-copy');
+  const match = make('input');
+  match.type = 'checkbox';
+  match.checked = demo;
+  matchBox.append(match, 'Same copy');
+  const heading = make('div', 'comparison-heading');
+  if (demo) {
+    heading.append(element('span', '', 'One Postpetal brief. Two Codex runs.'));
+  } else if (token) {
+    heading.append(button('Compare example references', 'image', compareReferences, 'small'));
+  }
+  heading.append(matchBox);
+  inside.append(heading, grid);
+  const views = [0, 1].map(side => {
+    const pane = make('div');
+    const select = make('select');
     select.setAttribute('aria-label', side ? 'Right direction' : 'Left direction');
-    choices.forEach(([name], i) => select.add(new Option(name, i)));
-    select.selectedIndex =
-      side === 0
-        ? 0
-        : saved.length && JSON.stringify(saved[0].direction) !== JSON.stringify(current)
-          ? 1
-          : saved.length + 1 + ((current.style + 1) % 3);
-    const picture = make('div');
-    pane.append(select, picture);
+    choices[side].forEach(([name], i) => select.add(new Option(name, i)));
+    select.selectedIndex = !side ? 0 : demo ? 1 : second;
+    if (demo) {
+      const title = make('div', 'example-head');
+      const image = make('img');
+      image.src = side ? SAMPLE.photos[2] : '/example-pottery.jpg';
+      image.alt = side ? 'Striped building facade' : 'Pottery poster';
+      const detail = make('div');
+      detail.append(element('span', '', image.alt), select);
+      title.append(image, detail);
+      pane.append(title);
+    } else pane.append(select);
+    const picture = make('div', 'compare-picture');
+    const controls = make('div');
+    pane.append(picture, controls);
     grid.append(pane);
-    const render = () => {
-      const d = choices[select.selectedIndex][1];
-      const preview = subject === -1 ? boardImage(d) : snapshot(subject, d);
-      preview.style.objectFit = 'contain';
-      preview.style.maxHeight = 'min(53vh,550px)';
-      picture.replaceChildren(preview);
-    };
-    select.onchange = render;
-    render();
-    return { render, select };
+    return { select, picture, controls };
   });
+  function selected(side) {
+    return choices[side][views[side].select.selectedIndex][1];
+  }
+  function candidate(side) {
+    const d = selected(side);
+    if (!side || !match.checked || matchBox.hidden) return d;
+    const copy = selected(0).study.copy;
+    return { ...d, study: { ...d.study, copy } };
+  }
+  function draw() {
+    matchBox.hidden = !selected(0).study || !selected(1).study ||
+      Object.keys(selected(0).pins).length > 0 || Object.keys(selected(1).pins).length > 0;
+    match.title = 'Use the first design’s words on both sides, including when applying a direction.';
+    views.forEach(({ picture, controls }, side) => {
+      const d = candidate(side);
+      const preview = subject === -1 ? boardImage(d) : snapshot(subject, d);
+      preview.setAttribute('aria-label', (routeOf(d)?.name || styles[d.style]) + ' · ' +
+        (subject === -1 ? 'All six assets' : formats[subject][0]));
+      picture.replaceChildren(preview);
+      controls.replaceChildren(dialNames(subject === -1 ? d : artAt(d, subject)));
+    });
+  }
+  views.forEach(v => v.select.onchange = draw);
+  match.onchange = draw;
   const target = make('select');
   target.setAttribute('aria-label', 'Asset to compare');
   target.add(new Option('All six assets', -1));
   formats.forEach(([n], i) => target.add(new Option(n, i)));
-  target.onchange = () => {
-    subject = Number(target.value);
-    views.forEach((v) => v.render());
+  target.value = String(subject);
+  target.onchange = () => { subject = Number(target.value); draw(); };
+  const apply = side => {
+    if (demo && focusIndex >= 0) focusAsset(-1);
+    choose(candidate(side));
   };
-  const apply = (side) => choose(choices[views[side].select.selectedIndex][1]);
-  const stacked = matchMedia('(max-width:780px)').matches;
   actions(
     target,
     button(stacked ? 'Use top' : 'Use left', null, () => apply(0), 'outlined'),
     button(stacked ? 'Use bottom' : 'Use right', null, () => apply(1), 'outlined'),
   );
-};
+  draw();
+}
+$('#compare').onclick = () => compare();
 $('#export').onclick = () => {
   modal('Export', 'Open any asset for its own PNG. A direction file includes any photos you added.');
   const list = make('div', 'actionlist');
   list.append(
     button('Full board · PNG', 'download', () => {
-      png(boardImage(current, 2), 'board');
+      png(boardImage(current, 2), 'board', current);
       sheet.close();
     }),
     button('Direction · JSON', 'file', () => {
       download(
         new Blob([JSON.stringify({ remix: 1, direction: current })], { type: 'application/json' }),
-        'Postpetal-direction.json',
+        brandFile(current) + '-direction.json',
       );
       sheet.close();
     }),
@@ -756,9 +892,10 @@ $('#export').onclick = () => {
 function valid(d, allowPins = true) {
   return (
     d &&
+    (d.study === undefined || validStudy(d.study)) &&
     [0, 1, 2].includes(d.style) &&
     Array.isArray(d.values) &&
-    d.values.length === 4 &&
+    d.values.length === controlsFor(d).length &&
     d.values.every((v) => Number.isInteger(v) && v >= 0 && v <= 100) &&
     Array.isArray(d.palette) &&
     d.palette.length === 5 &&
@@ -794,7 +931,8 @@ async function init() {
   await artReady;
   try {
     const data = await initStore();
-    if (data && valid(data.current)) {
+    if (data && valid(data.current) && Array.isArray(data.saved) &&
+        data.saved.every(s => s && typeof s.name === 'string' && valid(s.direction))) {
       await Promise.all([warm(data.current), ...data.saved.map((s) => warm(s.direction))]);
       current = data.current;
       saved = data.saved;
@@ -805,9 +943,16 @@ async function init() {
   // A preset changes the art direction while keeping imported photos and any pins.
   thumbnails.forEach((c, i) => renderArt(c, [0, 4, 5][i], preset(i), 0.6));
   new ResizeObserver(layout).observe(viewport);
+  function exampleLink() {
+    if (!token || location.hash !== '#references') return;
+    history.replaceState(null, '', location.pathname + location.search);
+    compareReferences();
+  }
+  window.addEventListener('hashchange', exampleLink);
+  exampleLink();
   layout();
   refresh();
 }
-init().catch(() => {
+window.addEventListener('DOMContentLoaded', () => init().catch(() => {
   toast('Could not load the bundled fonts or photos. Check that the studio files are together.');
-});
+}));

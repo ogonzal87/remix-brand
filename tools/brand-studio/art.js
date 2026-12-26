@@ -75,7 +75,7 @@ function renderArt(canvas, id, d, ratio = 1) {
   c.save();
   c.setTransform(width / w, 0, 0, height / h, 0, 0);
   const [s, b, e, t] = d.values.map((v) => v / 100);
-  const [ink, paper, accent, middle, faint] = d.palette.map((col, i) =>
+  const [ink, paper, accent, middle, faint] = d.study ? d.palette : d.palette.map((col, i) =>
     blend(
       col,
       t < 0.5 ? '#6c94ec' : '#ff8039',
@@ -161,11 +161,19 @@ function renderArt(canvas, id, d, ratio = 1) {
     c.beginPath();
     c.rect(x, y, a, r);
     c.clip();
-    const z = Math.max(a / img.naturalWidth, r / img.naturalHeight) * (1 + 0.56 * e);
+    const crop = d.study ? 0.25 : e;
+    const z = Math.max(a / img.naturalWidth, r / img.naturalHeight) * (1 + 0.56 * crop);
     const iw = z * img.naturalWidth,
       ih = z * img.naturalHeight;
     c.globalAlpha = strength;
-    c.drawImage(img, x + (a - iw) * (0.35 + e * 0.3), y + (r - ih) * align, iw, ih);
+    c.drawImage(img, x + (a - iw) * (0.35 + crop * 0.3), y + (r - ih) * align, iw, ih);
+    if (d.study) {
+      c.globalCompositeOperation = 'color';
+      c.globalAlpha = 0.8;
+      box(x, y, a, r, middle);
+      c.restore();
+      return;
+    }
     c.globalAlpha = 0.86;
     c.globalCompositeOperation = 'color';
     box(x, y, a, r, blend(t < 0.5 ? '#6990ba' : '#d99462', middle, 0.4));
@@ -418,6 +426,8 @@ function renderArt(canvas, id, d, ratio = 1) {
     txt('cuttings.', 29, 178 + 78 * scale, editor ? 97 : 82, color, highlight, 'left', 465);
     txt('Small business stories    /    Issue 07', 35, 333, 17, color, 'body', 'left', 487, 550);
   }
-  [hero, poster, social, launch, deck, ad, news][id]();
+  if (d.study?.directions[d.study.selected].frames) renderScene(c, d, id, w, h);
+  else if (d.study) compose(c, d, id, w, h, { box, txt, photo, arrow, head, highlight, scale });
+  else [hero, poster, social, launch, deck, ad, news][id]();
   c.restore();
 }

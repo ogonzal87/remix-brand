@@ -1,0 +1,215 @@
+[
+  {
+    "brand": "Postpetal",
+    "copy": [
+      {"title": "Plan the\nnext bloom.", "detail": "Build your campaign plan"},
+      {"title": "A studio\nin bloom.", "detail": "Join the planning workshop"},
+      {"title": "Make room\nfor ideas.", "detail": "Plan your next campaign"},
+      {"title": "Meet your\nnew rhythm.", "detail": "Explore Postpetal"},
+      {"title": "From idea\nto launch.", "detail": "Campaign planning for studios"},
+      {"title": "Small team.\nBig petals.", "detail": "Bring your plans together"},
+      {"title": "What’s\nblooming?", "detail": "See what’s on the calendar"}
+    ],
+    "directions": [
+      {
+        "name": "Clay Bloom",
+        "observed": "A cream headline floats directly above a single sunlit cup with a dark, grounded foot.",
+        "rule": "Center a sculptural petal beneath a close-set serif headline and let its shadow stretch sideways.",
+        "palette": ["#292710", "#FFF4D8", "#D7A66B", "#80532C", "#EBD2A8"],
+        "typography": {"face": "serif", "weight": 450, "tracking": -52, "leading": 90, "indent": 0, "casing": "original"},
+        "shape": [[49, 97], [15, 95], [2, 61], [13, 28], [20, 6], [41, 19], [52, 7], [74, 0], [98, 17], [91, 46], [87, 73], [76, 96]],
+        "layers": [
+          {"kind": "oval", "box": [30, 80, 69, 15], "start": 0, "end": 0, "stroke": 0, "opacity": 90, "copies": 1, "dx": 0, "dy": 0, "angle": 7, "turn": 0, "taper": 100},
+          {"kind": "curve", "box": [10, 10, 67, 83], "start": 3, "end": 3, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": -5, "turn": 0, "taper": 100},
+          {"kind": "curve", "box": [9, 3, 67, 82], "start": 4, "end": 2, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": -5, "turn": 0, "taper": 100},
+          {"kind": "curve", "box": [18, 11, 44, 65], "start": 1, "end": 2, "stroke": 3, "opacity": 65, "copies": 5, "dx": 5, "dy": 1, "angle": -10, "turn": 15, "taper": 70},
+          {"kind": "oval", "box": [23, 18, 11, 24], "start": 1, "end": 4, "stroke": 0, "opacity": 57, "copies": 1, "dx": 0, "dy": 0, "angle": 24, "turn": 0, "taper": 100}
+        ],
+        "frames": [
+          {"background": 0, "text": 1, "align": "left", "title": [7, 25, 47, 44], "brand": [7, 11, 31], "detail": [7, 86, 43], "art": [52, 10, 47, 81]},
+          {"background": 0, "text": 1, "align": "center", "title": [5, 14, 90, 25], "brand": [23, 7, 54], "detail": [9, 94, 82], "art": [16, 41, 78, 48]},
+          {"background": 0, "text": 1, "align": "center", "title": [5, 13, 90, 27], "brand": [24, 6, 52], "detail": [8, 94, 84], "art": [15, 42, 80, 47]},
+          {"background": 0, "text": 1, "align": "center", "title": [5, 14, 90, 27], "brand": [25, 6, 50], "detail": [12, 94, 76], "art": [20, 42, 70, 47]},
+          {"background": 0, "text": 1, "align": "left", "title": [7, 27, 48, 42], "brand": [7, 11, 30], "detail": [7, 87, 45], "art": [53, 7, 47, 87]},
+          {"background": 0, "text": 1, "align": "center", "title": [4, 13, 92, 28], "brand": [25, 6, 50], "detail": [7, 94, 86], "art": [20, 42, 70, 47]},
+          {"background": 0, "text": 1, "align": "left", "title": [7, 23, 47, 53], "brand": [7, 10, 25], "detail": [7, 89, 39], "art": [59, 1, 36, 98]}
+        ],
+        "dials": [
+          {
+            "name": "Glaze",
+            "hint": "Bring the fine contours and reflected light into view.",
+            "initial": 50,
+            "effects": [{"target": "3.opacity", "low": 30, "high": 100}, {"target": "4.opacity", "low": 20, "high": 94}, {"target": "3.stroke", "low": 1, "high": 5}]
+          },
+          {
+            "name": "Lean",
+            "hint": "Tilt the clay form and its highlight together.",
+            "initial": 50,
+            "effects": [{"target": "1.angle", "low": -19, "high": 9}, {"target": "2.angle", "low": -19, "high": 9}, {"target": "3.angle", "low": -24, "high": 4}]
+          },
+          {"name": "Footprint", "hint": "Grow the sculpture into the space beneath the headline.", "initial": 50, "effects": [{"target": "art.scale", "low": 83, "high": 117}]}
+        ]
+      },
+      {
+        "name": "Wide Mouth",
+        "observed": "The lower line of the headline reaches far beyond both ends of the upper line.",
+        "rule": "Give the words most of the page and use a slender curved rim to hold the open space below.",
+        "palette": ["#26240F", "#FFF5DC", "#DBAC71", "#755026", "#EBD5AC"],
+        "typography": {"face": "serif", "weight": 500, "tracking": -60, "leading": 87, "indent": 8, "casing": "original"},
+        "shape": [[0, 42], [20, 12], [77, 8], [100, 40], [90, 49], [69, 55], [50, 55], [30, 55], [10, 52], [0, 42], [17, 85], [80, 87]],
+        "layers": [
+          {"kind": "oval", "box": [2, 12, 96, 72], "start": 3, "end": 2, "stroke": 8, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": -4, "turn": 0, "taper": 100},
+          {"kind": "oval", "box": [5, 19, 90, 64], "start": 2, "end": 3, "stroke": 3, "opacity": 85, "copies": 4, "dx": 0, "dy": 10, "angle": -4, "turn": 0, "taper": 94},
+          {"kind": "oval", "box": [43, 36, 14, 26], "start": 3, "end": 3, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": -4, "turn": 0, "taper": 100}
+        ],
+        "frames": [
+          {"background": 1, "text": 0, "align": "left", "title": [5, 17, 82, 61], "brand": [6, 8, 26], "detail": [6, 91, 40], "art": [64, 76, 32, 20]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 17, 89, 46], "brand": [7, 7, 54], "detail": [7, 94, 84], "art": [-10, 65, 119, 23]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 12, 90, 47], "brand": [6, 6, 46], "detail": [7, 92, 80], "art": [15, 61, 91, 24]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 17, 89, 46], "brand": [6, 7, 46], "detail": [6, 93, 75], "art": [-7, 65, 88, 22]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 17, 86, 60], "brand": [6, 8, 29], "detail": [6, 91, 47], "art": [59, 76, 39, 21]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 15, 89, 47], "brand": [6, 7, 46], "detail": [6, 93, 83], "art": [18, 64, 89, 23]},
+          {"background": 1, "text": 0, "align": "left", "title": [4, 16, 64, 68], "brand": [5, 7, 23], "detail": [5, 93, 36], "art": [67, 24, 37, 50]}
+        ],
+        "dials": [
+          {"name": "Overhang", "hint": "Slide the second line outward beneath the first.", "initial": 50, "effects": [{"target": "type.indent", "low": 0, "high": 16}]},
+          {
+            "name": "Rim",
+            "hint": "Thicken the outer lip and spread its inner rings.",
+            "initial": 50,
+            "effects": [{"target": "0.stroke", "low": 2, "high": 14}, {"target": "1.dy", "low": 2, "high": 18}, {"target": "1.copies", "low": 2, "high": 6}]
+          },
+          {
+            "name": "Press",
+            "hint": "Tighten the lettering and bring the two lines together.",
+            "initial": 50,
+            "effects": [{"target": "type.tracking", "low": -55, "high": -65}, {"target": "type.leading", "low": 89, "high": 85}, {"target": "type.weight", "low": 350, "high": 650}]
+          }
+        ]
+      },
+      {
+        "name": "Handle Light",
+        "observed": "The olive opening inside the cup handle sits off-center against the bright ceramic body.",
+        "rule": "Enlarge the handle into an open petal loop at one edge and tuck the message against its inner side.",
+        "palette": ["#27250F", "#FFF3D5", "#D5A364", "#78502C", "#E9CEA0"],
+        "typography": {"face": "mixed", "weight": 550, "tracking": -42, "leading": 95, "indent": 0, "casing": "original"},
+        "shape": [[17, 96], [5, 69], [2, 27], [27, 11], [49, 0], [88, 4], [95, 32], [100, 58], [72, 88], [49, 91], [36, 94], [25, 93]],
+        "layers": [
+          {"kind": "curve", "box": [5, 6, 87, 89], "start": 3, "end": 3, "stroke": 29, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": 0, "turn": 0, "taper": 100},
+          {"kind": "curve", "box": [3, 3, 87, 89], "start": 4, "end": 2, "stroke": 26, "opacity": 100, "copies": 5, "dx": -5, "dy": -2, "angle": 0, "turn": -9, "taper": 85},
+          {"kind": "curve", "box": [6, 5, 81, 83], "start": 1, "end": 4, "stroke": 5, "opacity": 91, "copies": 1, "dx": 0, "dy": 0, "angle": -3, "turn": 0, "taper": 100},
+          {"kind": "curve", "box": [32, 30, 39, 42], "start": 2, "end": 4, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": 18, "turn": 0, "taper": 100}
+        ],
+        "frames": [
+          {"background": 0, "text": 1, "align": "right", "title": [47, 27, 47, 43], "brand": [64, 10, 30], "detail": [54, 88, 40], "art": [-10, -9, 55, 119]},
+          {"background": 0, "text": 1, "align": "left", "title": [7, 55, 87, 29], "brand": [7, 7, 51], "detail": [7, 94, 85], "art": [24, -15, 93, 67]},
+          {"background": 0, "text": 1, "align": "right", "title": [6, 56, 87, 28], "brand": [48, 7, 45], "detail": [10, 93, 83], "art": [-16, -13, 94, 66]},
+          {"background": 0, "text": 1, "align": "left", "title": [6, 55, 89, 30], "brand": [6, 7, 45], "detail": [6, 94, 83], "art": [31, -23, 90, 76]},
+          {"background": 0, "text": 1, "align": "right", "title": [45, 26, 49, 45], "brand": [63, 10, 31], "detail": [48, 88, 46], "art": [-12, -12, 55, 124]},
+          {"background": 0, "text": 1, "align": "left", "title": [6, 54, 89, 31], "brand": [6, 7, 44], "detail": [6, 94, 84], "art": [29, -22, 91, 74]},
+          {"background": 0, "text": 1, "align": "right", "title": [45, 21, 49, 54], "brand": [71, 9, 23], "detail": [55, 90, 39], "art": [-4, -26, 46, 152]}
+        ],
+        "dials": [
+          {
+            "name": "Handle",
+            "hint": "Open the loop or build up a broad ceramic edge.",
+            "initial": 50,
+            "effects": [{"target": "1.copies", "low": 2, "high": 8}, {"target": "1.taper", "low": 97, "high": 73}, {"target": "1.stroke", "low": 22, "high": 30}]
+          },
+          {"name": "Twist", "hint": "Turn the small petal inside the handle as the rim curls.", "initial": 50, "effects": [{"target": "3.angle", "low": -27, "high": 63}, {"target": "1.turn", "low": -18, "high": 0}]},
+          {"name": "Crop", "hint": "Pull the loop back or let it spill farther off the page.", "initial": 50, "effects": [{"target": "art.scale", "low": 82, "high": 118}]}
+        ]
+      }
+    ]
+  },
+  {
+    "brand": "Postpetal",
+    "copy": [
+      {"title": "Plan the\nrollout.", "detail": "One calendar for every campaign."},
+      {"title": "Make room\nto launch.", "detail": "Plan your next campaign."},
+      {"title": "What goes\nlive next?", "detail": "See every post in one place."},
+      {"title": "Meet your\ncalendar.", "detail": "Build your first campaign."},
+      {"title": "From idea\nto launch.", "detail": "Campaign planning for studios."},
+      {"title": "Keep posts\nin sync.", "detail": "Give the whole studio a view."},
+      {"title": "Next up,\nall lined up.", "detail": "See what’s on the calendar."}
+    ],
+    "directions": [
+      {
+        "name": "White Ribs",
+        "observed": "A narrow black sky runs down the left as bright ribs fan across the curved tower.",
+        "rule": "Keep the copy in the dark opening and let the striped facade run off three edges.",
+        "palette": ["#090909", "#FAFAF9", "#FFFFFF", "#343434", "#DADADA"],
+        "typography": {"face": "sans", "weight": 550, "tracking": -48, "leading": 94, "indent": 0, "casing": "original"},
+        "shape": [[12, 0], [41, 0], [72, 0], [100, 0], [96, 34], [98, 68], [100, 100], [64, 100], [30, 100], [0, 100], [10, 64], [15, 29]],
+        "layers": [
+          {"kind": "building", "box": [0, 0, 100, 100], "start": 0, "end": 1, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": 0, "turn": 0, "taper": 100},
+          {"kind": "box", "box": [0, 0, 5, 100], "start": 0, "end": 0, "stroke": 0, "opacity": 100, "copies": 1, "dx": 0, "dy": 0, "angle": 0, "turn": 0, "taper": 100}
+        ],
+        "frames": [
+          {"background": 0, "text": 1, "align": "left", "title": [6, 31, 38, 36], "brand": [6, 10, 24], "detail": [6, 88, 37], "art": [42, -9, 63, 121]},
+          {"background": 0, "text": 1, "align": "left", "title": [7, 57, 55, 24], "brand": [7, 7, 38], "detail": [7, 92, 56], "art": [48, -6, 78, 112]},
+          {"background": 0, "text": 1, "align": "left", "title": [7, 26, 49, 26], "brand": [7, 8, 34], "detail": [7, 89, 48], "art": [50, -14, 74, 126]},
+          {"background": 0, "text": 1, "align": "left", "title": [6, 44, 48, 27], "brand": [6, 8, 35], "detail": [6, 90, 48], "art": [49, -4, 68, 115]},
+          {"background": 0, "text": 1, "align": "left", "title": [6, 30, 42, 40], "brand": [6, 10, 24], "detail": [6, 89, 40], "art": [45, -17, 58, 135]},
+          {"background": 0, "text": 1, "align": "left", "title": [6, 33, 51, 28], "brand": [6, 9, 32], "detail": [6, 90, 50], "art": [52, -8, 68, 118]},
+          {"background": 0, "text": 1, "align": "left", "title": [5, 24, 40, 51], "brand": [5, 9, 18], "detail": [5, 90, 33], "art": [43, -32, 64, 161]}
+        ],
+        "dials": [
+          {"name": "Reveal", "hint": "Slide the tower right to widen the strip of black sky.", "initial": 50, "effects": [{"target": "art.x", "low": -5, "high": 5}]},
+          {"name": "Height", "hint": "Zoom vertically from a broad view to a tight crop of the ribs.", "initial": 50, "effects": [{"target": "art.height", "low": 90, "high": 110}]},
+          {"name": "Light", "hint": "Bring the white facade out of shadow.", "initial": 80, "effects": [{"target": "0.opacity", "low": 40, "high": 100}]}
+        ]
+      },
+      {
+        "name": "Narrow Gaps",
+        "observed": "At the left bend, white columns nearly touch before opening into wide black gaps.",
+        "rule": "Set huge tight lettering against white, then open a row of black slits across the remaining space.",
+        "palette": ["#070707", "#FCFCFA", "#000000", "#393939", "#E3E3E0"],
+        "typography": {"face": "sans", "weight": 900, "tracking": -60, "leading": 87, "indent": 7, "casing": "upper"},
+        "shape": [[32, 0], [43, 0], [56, 0], [66, 0], [73, 32], [85, 66], [100, 100], [67, 100], [34, 100], [0, 100], [19, 64], [29, 32]],
+        "layers": [{"kind": "box", "box": [1, -28, 1, 156], "start": 0, "end": 0, "stroke": 0, "opacity": 100, "copies": 23, "dx": 96, "dy": 0, "angle": 0, "turn": -10, "taper": 290}],
+        "frames": [
+          {"background": 1, "text": 0, "align": "left", "title": [5, 23, 67, 59], "brand": [5, 9, 24], "detail": [5, 91, 43], "art": [73, 0, 27, 100]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 13, 90, 34], "brand": [6, 6, 42], "detail": [6, 53, 76], "art": [-2, 60, 105, 42]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 39, 90, 37], "brand": [6, 8, 43], "detail": [6, 89, 77], "art": [0, 15, 100, 18]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 21, 90, 39], "brand": [6, 8, 39], "detail": [6, 68, 73], "art": [0, 76, 100, 25]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 22, 74, 61], "brand": [5, 9, 26], "detail": [5, 92, 46], "art": [80, -2, 21, 104]},
+          {"background": 1, "text": 0, "align": "left", "title": [5, 30, 90, 39], "brand": [6, 8, 36], "detail": [6, 78, 76], "art": [0, 85, 101, 16]},
+          {"background": 1, "text": 0, "align": "left", "title": [4, 20, 60, 60], "brand": [4, 9, 17], "detail": [4, 91, 36], "art": [67, 0, 34, 100]}
+        ],
+        "dials": [
+          {"name": "Slits", "hint": "Pack more black columns into the same opening.", "initial": 50, "effects": [{"target": "0.copies", "low": 12, "high": 34}]},
+          {"name": "Lean", "hint": "Fan the slits outward from a fixed vertical edge.", "initial": 50, "effects": [{"target": "0.turn", "low": 0, "high": -20}]},
+          {"name": "Flush", "hint": "Move the second line from flush left to a deeper inset.", "initial": 50, "effects": [{"target": "type.indent", "low": 0, "high": 14}]},
+          {"name": "Ink", "hint": "Shift the headline from medium strokes to dense black letters.", "initial": 80, "effects": [{"target": "type.weight", "low": 700, "high": 950}]}
+        ]
+      },
+      {
+        "name": "Floor Lines",
+        "observed": "Dim curved floors cross the white vertical ribs like shallow arcs in the dark glass.",
+        "rule": "Enlarge the floor arcs into a stack of thin silver contours and center the words in the open sky.",
+        "palette": ["#0A0A0B", "#FAFAFA", "#FFFFFF", "#48484A", "#C9C9CB"],
+        "typography": {"face": "mixed", "weight": 500, "tracking": -36, "leading": 99, "indent": 0, "casing": "original"},
+        "shape": [[0, 51], [14, 13], [34, 2], [52, 3], [76, 4], [93, 23], [100, 48], [89, 79], [70, 96], [48, 97], [24, 96], [8, 80]],
+        "layers": [
+          {"kind": "curve", "box": [-15, 6, 130, 94], "start": 1, "end": 3, "stroke": 3, "opacity": 100, "copies": 16, "dx": 0, "dy": 63, "angle": -5, "turn": 7, "taper": 105},
+          {"kind": "curve", "box": [-15, 5, 130, 94], "start": 2, "end": 2, "stroke": 8, "opacity": 95, "copies": 1, "dx": 0, "dy": 0, "angle": -5, "turn": 0, "taper": 100}
+        ],
+        "frames": [
+          {"background": 0, "text": 1, "align": "center", "title": [20, 19, 60, 39], "brand": [35, 8, 30], "detail": [27, 65, 46], "art": [-9, 70, 118, 67]},
+          {"background": 0, "text": 1, "align": "center", "title": [7, 19, 86, 29], "brand": [23, 7, 54], "detail": [12, 55, 76], "art": [-33, 59, 166, 76]},
+          {"background": 0, "text": 1, "align": "center", "title": [8, 24, 84, 30], "brand": [25, 9, 50], "detail": [13, 61, 74], "art": [-14, 66, 128, 59]},
+          {"background": 0, "text": 1, "align": "center", "title": [8, 18, 84, 33], "brand": [24, 7, 52], "detail": [12, 59, 76], "art": [-25, 64, 151, 68]},
+          {"background": 0, "text": 1, "align": "center", "title": [16, 19, 68, 40], "brand": [36, 8, 28], "detail": [25, 66, 50], "art": [-7, 71, 114, 61]},
+          {"background": 0, "text": 1, "align": "center", "title": [7, 22, 86, 33], "brand": [25, 8, 50], "detail": [12, 62, 76], "art": [-8, 68, 116, 57]},
+          {"background": 0, "text": 1, "align": "center", "title": [22, 16, 56, 44], "brand": [39, 7, 22], "detail": [29, 67, 42], "art": [-2, 73, 104, 72]}
+        ],
+        "dials": [
+          {"name": "Floors", "hint": "Change the number of silver floor edges beneath the bright rim.", "initial": 50, "effects": [{"target": "0.copies", "low": 7, "high": 25}]},
+          {"name": "Bend", "hint": "Widen the curved floors until their crowns look almost flat.", "initial": 40, "effects": [{"target": "art.width", "low": 80, "high": 130}]},
+          {"name": "Rim", "hint": "Thicken the top edge and the finer lines below it together.", "initial": 50, "effects": [{"target": "1.stroke", "low": 3, "high": 13}, {"target": "0.stroke", "low": 1, "high": 5}]}
+        ]
+      }
+    ]
+  }
+]

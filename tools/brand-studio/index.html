@@ -2,9 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <!-- studio-session -->
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <title>Remix Brand Studio · Postpetal</title>
     <link rel="stylesheet" href="./studio.css" />
+    <link rel="stylesheet" href="./reference.css" />
   </head>
   <body>
     <header>
@@ -14,6 +16,8 @@
       </div>
       <span class="slash">/</span><span class="brandname" title="Fictional brand for this demo">Postpetal</span>
       <div class="header-tools">
+        <button id="reference" class="outlined" data-icon="image" aria-label="Add reference" title="Add reference"><span>Add reference</span></button>
+        <span class="line"></span>
         <button id="undo" class="icon" aria-label="Undo" title="Undo (⌘ Z)" data-icon="undo"></button>
         <button id="redo" class="icon" aria-label="Redo" title="Redo (⇧ ⌘ Z)" data-icon="redo"></button>
         <span class="line"></span>
@@ -69,9 +73,12 @@
         <section class="directions">
           <div class="row">
             <h1>Direction</h1>
+            <button id="originals" class="small" hidden>Presets</button>
             <button id="saved" class="small" data-icon="stack">Saved <span id="count"></span></button>
           </div>
           <div id="presets"></div>
+          <div id="routes" hidden></div>
+          <button id="principle" hidden></button>
         </section>
         <section class="tuning">
           <div class="row">
@@ -105,6 +112,9 @@
     <input type="file" id="dataFile" accept=".json" hidden />
     <script src="./brand.js"></script>
     <script src="./art.js"></script>
+    <script src="./composition.js"></script>
+    <script src="./scene.js"></script>
     <script src="./studio.js"></script>
+    <script src="./reference.js"></script>
   </body>
 </html>
