@@ -1,6 +1,6 @@
 # Brand Precedents
 
-`remix-brand` and `remix-brand-distill` read the same index. The shared lookup builds it on demand from the **8 shared notes** in [decisions](decisions/). Personal mode adds private digests from a separate workspace. The index is built in memory for each lookup. A row ends in `shared` or `private`.
+`remix-brand` and `remix-brand-distill` read the same index. The shared lookup builds it on demand from the **10 shared notes** in [decisions](decisions/). Personal mode adds private digests from a separate workspace. The index is built in memory for each lookup. A row ends in `shared` or `private`.
 
 This library is small on purpose. It holds only decisions about brand work, and it grows as new sources are distilled and published.
 
@@ -21,7 +21,7 @@ python3 -B core/library.py show character/find-an-identity-in-a-familiar-practic
 
 | What are you deciding? | Notes |
 | --- | --- |
-| [What would people care about?](decisions/character.md) | Carry a first gesture into the next visit. Spend novelty where it changes the relationship. Give the tool people touch most a recognizable identity. Check who gets credit for a memorable campaign. Find an identity in a familiar practice. |
+| [What would people care about?](decisions/character.md) | Carry a first gesture into the next visit. Spend novelty where it changes the relationship. Give the tool people touch most a recognizable identity. Check who gets credit for a memorable campaign. Find an identity in a familiar practice. Put unusual care into one detail a client will notice. Let one animation explain what the product does. |
 | [Which decisions should a system make for us?](decisions/systems.md) | Automate the repeatable adaptation. |
 | [How can we get past the obvious idea?](decisions/unexpected.md) | Break one of your own taste preferences. |
 | [How can people steer AI while they think?](decisions/voice.md) | Give an ordinary word several visible meanings. |
