@@ -188,6 +188,22 @@ Omit Terms, Overlap or Compare if absent. Copy existing IDs from `index`. Keep t
 
 **Try** asking a potter to show how they sign a finished piece. With permission, try the maker’s mark on a campaign beside a generic handmade treatment. Check whether anyone recognizes it at phone size before making it a recurring signature.
 
+### Put unusual care into one detail a client will notice
+
+**Source summary** For the Collins site, Schwaibold’s studio built a shelf of case studies whose books bounce and settle on each other. He laid it out in Figma and a developer worked on the bounce. Asked why one interaction deserved a person’s dedicated time, he said clients of a branding studio look for such details. They take them as a sign of the care their own project would get. He also called it a way to show off craft. [Marvin Schwaibold · 9:35](https://www.youtube.com/watch?v=eojywvxqoLc&t=575s) [Marvin Schwaibold · 10:02](https://www.youtube.com/watch?v=eojywvxqoLc&t=602s) [Marvin Schwaibold · 10:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=645s) [Marvin Schwaibold · 11:16](https://www.youtube.com/watch?v=eojywvxqoLc&t=676s)
+
+**Remix’s take** A detail can work as evidence. For a company that sells craft, one finished moment tells a prospect more than a claim about quality. This is the maker’s view of his own work. He gave no client’s account of it.
+
+**Try** picking one moment a prospective client is sure to touch. Finish it far beyond what the task requires. Ask new clients what they remember from the site. Watch whether the detail slows anyone down.
+
+### Let one animation explain what the product does
+
+**Source summary** Reviewing a site full of small generated illustrations, Schwaibold recalled work for Gemini. Strands that stood for the model’s abilities came together into a helix, thinned to a line and became the name. He said that one piece of motion explained the model and stayed in his memory. He suggested hiring an illustrator who specializes in information graphics, so the explanation could become part of the identity. On another site he said a similar braided animation lost its effect when it was repeated behind many cards. [Marvin Schwaibold · 39:03](https://www.youtube.com/watch?v=eojywvxqoLc&t=2343s) [Marvin Schwaibold · 39:31](https://www.youtube.com/watch?v=eojywvxqoLc&t=2371s) [Marvin Schwaibold · 39:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=2390s) [Marvin Schwaibold · 47:43](https://www.youtube.com/watch?v=eojywvxqoLc&t=2863s)
+
+**Remix’s take** An image that explains the product can become the thing people remember the brand by. Many decorative images explain nothing and compete with each other. Repeating the one good image spends it. He recalled the Gemini work from memory and gave no result for it.
+
+**Try** replacing a set of decorative illustrations with one animation that shows how the product works. Use it once. Ask people a day later what the product does and what they remember seeing.
+
 ## Library: systems
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
