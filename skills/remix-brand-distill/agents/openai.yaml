@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remix Brand Distill"
+  short_description: "Extract and test reusable design decisions"
+  default_prompt: "Use $remix-brand-distill to extract decisions from one selected clip and show which one changes the answer to my design question."
