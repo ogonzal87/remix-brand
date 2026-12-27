@@ -55,6 +55,12 @@ On a new installation expect `standard | 10 shared | 0 private | 10 total`. Open
 
 [Brand Studio](tools/README.md) is an optional browser companion. The skill works without it.
 
+## Run Brand Studio with Codex
+
+From the downloaded Remix Brand folder, run `python3 -B studio.py` with Python 3.9+ and a recent Codex CLI signed in through `codex login` with ChatGPT. Studio opens on this computer. Choose **Add reference** to explore three interpretations, then **Use as direction** to try one across the canvas. Each direction gets its own layouts and controls. Open **Compare → Compare example references** to try two recorded runs on the same brief. No skill installation or API key is needed.
+
+Analysis sends a resized reference, brand name and brief to OpenAI using your Codex access and plan limits. Editing, saving and exporting run locally. See [the Studio guide](tools/README.md#generate-from-a-reference) for details.
+
 ## Add your own notes
 
 The shared library is a starting point. Your own curated notes make it yours. This needs a coding agent, because the notes are saved on your computer.
