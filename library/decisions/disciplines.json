@@ -8,5 +8,12 @@
   "unexpected/break-one-of-your-own-taste-preferences": ["product", "brand"],
   "voice/give-an-ordinary-word-several-visible-meanings": ["brand", "interaction"],
   "character/put-unusual-care-into-one-detail-a-client-will-notice": ["brand", "motion"],
-  "character/let-one-animation-explain-what-the-product-does": ["brand", "motion"]
+  "character/let-one-animation-explain-what-the-product-does": ["brand", "motion"],
+  "unexpected/put-the-message-on-something-the-audience-already-handles": ["brand", "content"],
+  "systems/build-a-campaign-on-a-pairing-with-one-part-to-swap": ["brand"],
+  "systems/name-the-off-limits-topics-and-skip-review-for-the-rest": ["brand", "content"],
+  "character/write-to-the-first-customers-yourself": ["brand", "hospitality"],
+  "reach/give-each-city-its-own-account-and-its-own-faces": ["brand", "content"],
+  "reach/pay-for-reach-when-the-product-is-too-plain-to-spread": ["brand"],
+  "reach/film-it-so-the-voice-can-be-replaced": ["brand", "content"]
 }

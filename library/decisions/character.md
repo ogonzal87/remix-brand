@@ -57,3 +57,11 @@
 **Remix’s take** An image that explains the product can become the thing people remember the brand by. Many decorative images explain nothing and compete with each other. Repeating the one good image spends it. He recalled the Gemini work from memory and gave no result for it.
 
 **Try** replacing a set of decorative illustrations with one animation that shows how the product works. Use it once. Ask people a day later what the product does and what they remember seeing.
+
+## Write to the first customers yourself
+
+**Source summary** John said that for his own clothing line, which he described as close to merchandise, his wife emailed every one of the first thousand customers. Before the second release they wrote to all of them again and offered an early order at a discount. He said the aim was to learn who the buyers were, what they were into, whether they liked the product and what sizes they wanted. He said people ask how to do this with AI, and that doing so defeats the point. Earlier he described a womenswear brand he worked on. Its team used to look up every customer by hand, because about one in eight was an influencer. A tool now does that lookup. [Oren John · 29:26](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=1766s) [Oren John · 35:34](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2134s) [Oren John · 36:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2162s)
+
+**Remix’s take** Finding out who a customer is can be handed to a tool. The message is the part the customer sees. A small brand can still write a thousand of them, and a large one cannot. This is his account of his own businesses. He gave no reply rates.
+
+**Try** writing by hand to the next fifty customers with one question about why they bought. Send fifty others the usual automated message. Compare how many reply and what you learn from the answers. Stop if the answers repeat and nobody writes back.
