@@ -10,3 +10,18 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 
 **Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
 
+## Build a campaign on a pairing with one part to swap
+
+**Source summary** Murray described LEGO ads that pair a few bricks with the shadow of something else, such as a boat or a dinosaur. He counts a visual idea as a device when endless subjects could be slotted into it. His other example was a Twitter campaign from before the rename. It paired the hashtag with a different person or image each time. He said examples like these rest on two or three standout ingredients and called for restraint. [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s) [Jason Murray · 12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s) [Jason Murray · 14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s) [Jason Murray · 14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+
+**Remix’s take** A pairing with one fixed part and one part that changes lets a team make the tenth ad without a new idea. The fixed part keeps the series recognizable. These are Murray’s readings of finished ads. He did not work on them and gave no results.
+
+**Try** writing the pairing as a sentence with one blank. Fill the blank ten times before making anything. If you run out by the fifth, or the later ones need a caption to make sense, treat the idea as a single ad.
+
+## Name the off-limits topics and skip review for the rest
+
+**Source summary** John was hired to make a series of videos for Cash App. He said the company had decided it needed more room in what creators could say, including on harder subjects. It kept its usual standard, with legal review, and added a second one. Under the second, a few named topics were off limits and the rest went out without legal review. A set amount of content, a group of creators or one campaign worked under those rules. He said everyone then knew where the goalposts were. [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s) [Oren John · 1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s) [Oren John · 1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)
+
+**Remix’s take** A short list of things never to do can replace a check on everything else. People move faster when the limit is stated before the work starts. This is a hired creator’s account of a client’s rules. The company’s own description is not in the interview, and he gave no figures for how the videos did.
+
+**Try** writing down the three things a reviewer most often blocks. Let one small team publish without review as long as they stay clear of those three. Review a sample afterwards. Return to full review if the sample turns up a problem the list did not name.

@@ -204,6 +204,42 @@ Omit Terms, Overlap or Compare if absent. Copy existing IDs from `index`. Keep t
 
 **Try** replacing a set of decorative illustrations with one animation that shows how the product works. Use it once. Ask people a day later what the product does and what they remember seeing.
 
+### Write to the first customers yourself
+
+**Source summary** John said that when he and his wife started a small clothing line, she emailed every one of the first thousand customers. Before the second release they wrote to all of them again and offered an early order at a discount. He said the aim was to learn who the buyers were, whether they liked the product and how it fit. He said people ask how to do this with AI, and that doing so defeats the point. Earlier he described a womenswear brand he works with. Its team used to look up every customer by hand, because about one in eight was an influencer. A tool now does that lookup. [Oren John · 29:26](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=1766s) [Oren John · 35:34](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2134s) [Oren John · 36:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2162s)
+
+**Remix’s take** Finding out who a customer is can be handed to a tool. The message is the part the customer sees. A small brand can still write a thousand of them, and a large one cannot. This is his account of his own businesses. He gave no reply rates.
+
+**Try** writing by hand to the next fifty customers with one question about why they bought. Send fifty others the usual automated message. Compare how many reply and what you learn from the answers. Stop if the answers repeat and nobody writes back.
+
+## Library: reach
+
+These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
+
+### Give each city its own account and its own faces
+
+**Source summary** John described Derschutze, a clothing brand whose content is skits about people who love clothes, made with the founder and a few recurring creators. He said it runs separate accounts by region. The London account has different creators making London content, and a New York one was starting alongside the store there. His reason was that platforms show people content from where they live, so a local account sends people to the local store. [Oren John · 16:10](https://www.youtube.com/watch?v=k8R8d0xWskk&t=970s) [Oren John · 16:40](https://www.youtube.com/watch?v=k8R8d0xWskk&t=1000s)
+
+**Remix’s take** A format that works can travel while the people and places in it stay local. This is an outside observer’s reading of the accounts. He gave no sales or follower figures, and the brand’s own reasons are not in the video.
+
+**Try** filming one format that already works again with someone who lives in the second city, in places locals would recognize. Run it from a separate account for a month. Compare how many viewers are in that city with the same format posted from the main account. Fold it back if the local account cannot be fed every week.
+
+### Pay for reach when the product is too plain to spread
+
+**Source summary** John said Elwood’s unpaid posts mostly do poorly and its best content runs as paid ads. In his account the company makes videos such as an outfit walk-through to work as ads, then runs many variations of one concept. He tied this to the product. The clothes are basics meant to go with what a customer already owns, and he said basics are hard to make go viral. He added that the company counts on customers coming back for new colors. [Oren John · 4:17](https://www.youtube.com/watch?v=k8R8d0xWskk&t=257s) [Oren John · 4:51](https://www.youtube.com/watch?v=k8R8d0xWskk&t=291s) [Oren John · 5:45](https://www.youtube.com/watch?v=k8R8d0xWskk&t=345s) [Oren John · 6:02](https://www.youtube.com/watch?v=k8R8d0xWskk&t=362s)
+
+**Remix’s take** Some products give people nothing to pass along. Chasing shares for them uses up effort that could go into showing the product clearly to a likely buyer. John inferred this from the public accounts and their like counts. He cited nobody at the company.
+
+**Try** sorting products into those a stranger would send to a friend and those they would not. For the second group, stop judging posts by shares. Make one clear demonstration, pay to show it to likely buyers and count repeat orders. If a plain product does spread unpaid, move it to the first group.
+
+### Film it so the voice can be replaced
+
+**Source summary** John said that at Gel Blaster his team filmed from the player’s point of view with a phone on a neck rig, so viewers saw hands and the toy. That footage could take a voiceover in any language. They made English and Spanish versions. He said the Spanish TikTok account grew far larger than the US one, because little was being made in Spanish at the time. He described doing the same in beauty, where people with different looks remake a script that worked. [Oren John · 1:13:54](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4434s) [Oren John · 1:14:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4442s) [Oren John · 1:14:51](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4491s)
+
+**Remix’s take** Keeping the speaker’s face out of the shot turns one recording into several. It can also open an audience that few others are making things for. This is his account of his own past work. He gave no numbers.
+
+**Try** recording a demonstration with no face and no words on screen. Add narration in two languages. Post both and compare how many people watch to the end. If viewers say they miss seeing a person, test one version with a local presenter.
+
 ## Library: systems
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
@@ -216,6 +252,22 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 
 **Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
 
+### Build a campaign on a pairing with one part to swap
+
+**Source summary** Murray described LEGO ads that pair a few bricks with the shadow of something else, such as a boat or a dinosaur. He counts a visual idea as a device when endless subjects could be slotted into it. His other example was a Twitter campaign from before the rename. It paired the hashtag with a different person or image each time. He said examples like these rest on two or three standout ingredients and called for restraint. [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s) [Jason Murray · 12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s) [Jason Murray · 14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s) [Jason Murray · 14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+
+**Remix’s take** A pairing with one fixed part and one part that changes lets a team make the tenth ad without a new idea. The fixed part keeps the series recognizable. These are Murray’s readings of finished ads. He did not work on them and gave no results.
+
+**Try** writing the pairing as a sentence with one blank. Fill the blank ten times before making anything. If you run out by the fifth, or the later ones need a caption to make sense, treat the idea as a single ad.
+
+### Name the off-limits topics and skip review for the rest
+
+**Source summary** John was hired to make a series of videos for Cash App. He said the company had decided it needed more room in what creators could say, including on harder subjects. It kept its usual standard, with legal review, and added a second one. Under the second, a few named topics were off limits and the rest went out without legal review. A set amount of content, a group of creators or one campaign worked under those rules. He said everyone then knew where the goalposts were. [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s) [Oren John · 1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s) [Oren John · 1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)
+
+**Remix’s take** A short list of things never to do can replace a check on everything else. People move faster when the limit is stated before the work starts. This is a hired creator’s account of a client’s rules. The company’s own description is not in the interview, and he gave no figures for how the videos did.
+
+**Try** writing down the three things a reviewer most often blocks. Let one small team publish without review as long as they stay clear of those three. Review a sample afterwards. Return to full review if the sample turns up a problem the list did not name.
+
 ## Library: unexpected
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
@@ -227,6 +279,14 @@ These notes paraphrase published accounts. Timestamps refer to transcripts. We d
 **Remix’s take** A designer’s favorite visual style can narrow the options before anyone else gets a say.
 
 **Try** one version you would normally reject on taste alone. Keep the task intact. Check whether the people who will use it prefer it and can still read it. One family’s preference may be different from your audience’s.
+
+### Put the message on something the audience already handles
+
+**Source summary** Murray showed a student’s speculative campaign for a travel company. Her idea was to make the cost of waiting impossible to ignore. She printed the excuses people give for traveling later, such as after retiring or after making more money, on boarding passes. Murray called the passes the one clear ingredient and said the choice looks simple once it is made. He added that an art director looks for an ingredient that can run through every placement, ideally one that works in an outdoor ad and at an event. [Jason Murray · 19:59](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1199s) [Jason Murray · 20:10](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1210s) [Jason Murray · 20:34](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1234s) [Jason Murray · 21:30](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1290s)
+
+**Remix’s take** An object people already handle brings its own meaning. A boarding pass says a trip is booked, so an excuse printed on one reads as a trip that never happened. This was portfolio work. Murray gave no audience response to it.
+
+**Try** listing what a customer holds or sees while doing the thing your message is about, such as a receipt, a ticket or a calendar invitation. Put the line on one of them. Make a plain headline over a photo for comparison. Show each for a few seconds and ask what it was about. Keep the headline if people take the object for a gimmick or miss the point.
 
 ## Library: voice
 
