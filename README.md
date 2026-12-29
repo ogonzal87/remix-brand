@@ -102,7 +102,7 @@ Ask “What did you borrow from me?” to distinguish your preferences from othe
 ```sh
 python3 -B core/library.py status
 python3 -B core/library.py index --standard
-python3 -B core/library.py show character/find-an-identity-in-a-familiar-practice --standard
+python3 -B core/library.py show character/build-the-brand-from-something-the-staff-already-do --standard
 python3 -B core/library.py find "campaign" --standard
 ```
 

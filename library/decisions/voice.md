@@ -2,11 +2,16 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Give an ordinary word several visible meanings
+## Answer a vague word with three different pictures
 
-**Source summary** Kumar saw people stitch together technical prompt terms they barely understood. Luma’s Brainstorm could take a red kitchen in different directions and let a person follow the color into brick or terracotta. [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
+**Use when:** someone asks AI for something like “calmer” or “warmer”.
 
-**Remix’s take** A few visible alternatives can help someone explain what they meant by a word like “calmer.”
+**Do:** show three versions that read the word differently, such as more space, slower motion or softer contrast. Let them pick one and continue from it.
 
-**Try** interpreting “calmer” through spacing, motion and contrast in three distinct drafts. Let the person pick a detail for the next pass. If every draft feels alike, the person still has to supply all the vocabulary.
+**Why:** people know what they mean when they see it. They shouldn’t need to learn technical terms.
 
+**Skip if:** the three versions look alike. Then the choice doesn’t help.
+
+**Example:** Tuhin Kumar saw people paste together technical prompt words they barely understood. Luma’s Brainstorm could take a “red kitchen” in several directions, such as brick or terracotta.
+
+**Source:** [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)

@@ -53,14 +53,31 @@ Test a paraphrase and one changed constraint. The first should preserve useful c
 
 Show the concrete options first. In a blind review, stop for a choice before revealing the recommendation, sources or method behind each option. At the reveal, explain which choice changed, one discarded connection and what would reverse the recommendation. Separate your adaptation from the original account. Say what you tested and what still needs people.
 
+### Write so a stranger understands it
+
+The readers are a designer and an AI agent. Neither has seen the source. The agent chooses from the title and the **Use when** line alone. These rules apply to private and shared notes.
+
+- **Title.** Say what to do in everyday words. “Don’t ask for sign-up before showing a result” works. “Let a reaction disappear” is a riddle.
+- **Use when.** Name the situation in one short sentence that finishes “Use this when…”.
+- **Do and Why.** Give the action first, then one reason. Use short sentences and common words.
+- **Example.** Say what a person or product did, in two or three sentences. Explain any name a reader may not know. If the example comes from another field, say how it connects. Say when it is one person’s opinion or has no data. Start with “Imagine” if you made it up.
+
+For example, a shared note reads
+
+> **Use when:** people talk and work on the same canvas.
+> **Do:** fade casual messages after a few seconds. Give decisions a permanent place.
+> **Why:** old chatter clutters the work, but people who join late still need the decisions.
+
+Leave out an idea you can’t say this plainly.
+
 ### Publish to the shared library
 
 Publish only when the designer asks for it, and only from a git clone of a Remix repository they maintain. A published note is public and carries their name. Everything else stays in the private library.
 
 1. Extract the decisions as above. Decide which Remix library each one belongs to. Ideas for products and features go to `remix-product`. Identity, campaigns and art direction go to `remix-brand`. Components, tokens and system rules go to `remix-ds`. One source can feed more than one library. Keep only the decisions someone would reuse in another project, at most three per library from one source.
 2. Work in the matching repository. If the designer has no clone of it, save the decision privately and say which repository it belongs to.
-3. Add each decision to the question file in `library/decisions/` that fits, or start a new question file with a first-level heading. Use a second-level heading that names the move, then three paragraphs that begin with **Source summary**, **Remix’s take** and **Try**, in that order. Paraphrase the account in the summary and link the source with its timestamp or section. Quote no more than a short phrase.
-4. Add the new ID and one or two disciplines to `library/decisions/disciplines.json`. The ID is the filename without `.md`, a slash and the heading in lowercase with hyphens.
+3. Add each decision to the question file in `library/decisions/` that fits, or start a new question file with a first-level heading. Use a second-level heading, then one paragraph each for **Use when:**, **Do:**, **Why:**, **Skip if:** (only when there is a real exception), **Example:** and **Source:**, in that order. Write them in plain language, as described below. Link the source with its timestamp or section. Quote no more than a short phrase.
+4. Add the new ID and one or two disciplines to `library/decisions/disciplines.json`. The ID is the filename without `.md`, a slash and the heading in lowercase with hyphens. If you change the title of an existing note, add its old and new ID to `library/decisions/renamed.json`, because private notes may link to the old one.
 5. Update the note counts in `README.md` and `library/README.md`. Run `python3 -B core/chat.py`, then `python3 -B -m unittest discover -s tests`. Fix what fails.
 6. Create a branch, commit, push it and open a pull request. Never push to the main branch. Give the designer the link and leave the merge to them.
 
@@ -84,7 +101,7 @@ Start with `status` in that scope. If a connection is missing, say so when it af
 6. Check each surprising idea against what the product can actually know and do. A distant analogy makes an idea more original and less likely to work. Say what would sink it.
 7. Keep only influences that change an action, a trade-off or a test. When explaining a decision distinguish the source, the designer's judgment, customer evidence and your own hypothesis. Keep attribution out of blind reviews until the choice.
 
-Treat **Source summary** as a paraphrase of the linked account. Credit each speaker only for what they described. Remix supplies the heading, **Remix’s take** and the experiment under **Try**. If you propose a new application, distinguish it from both the account and the existing experiment.
+Each shared note says when it applies (**Use when**), what to do (**Do**), the reason (**Why**), any exception (**Skip if**), and what a real person or product did (**Example**), with a link (**Source**). Credit each person only for what the example says they did or said. The advice in the other fields is Remix’s wording, not a quote. An example that starts with “Imagine” is invented, so never present it as evidence. If you propose a new use, say that it is yours.
 
 ### Shape the idea together
 
@@ -146,156 +163,248 @@ Omit Terms, Overlap or Compare if absent. Copy existing IDs from `index`. Keep t
 
 ## Library: character
 
-### Carry a first gesture into the next visit
+### Show people something they made last time when they return
 
-**Source summary** Puckett gave people who paid before the course opened a library card they could personalize and sign. They saw the same card again when the library opened. [Josh Puckett on Interface Craft · 01:31](https://www.youtube.com/watch?v=wym3V9FycTk&t=91s) · [Designing the card · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s)
+**Use when:** people sign up now and come back later, such as for a course or an event.
 
-**Remix’s take** Recognizing your own signature on a return visit could make the place feel like yours.
+**Do:** let them make one small personal thing at sign-up. Show the same thing when they return.
 
-**Try** making a small choice today leave a recognizable trace at the next visit. Show both visits together. If the person came to do something urgent, let them start immediately.
+**Why:** seeing your own mark makes the place feel like yours.
 
-### Spend novelty where it changes the relationship
+**Skip if:** they came back to do something urgent. Let them start right away.
 
-**Source summary** Yuan contrasted the novelty of a first exchange with the familiarity of everyday messages. In Dot, people introduced themselves by writing and sending a letter. It shrank away while Dot took a moment before the first chat. [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s) · [Choosing novelty · 31:14](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1874s)
+**Example:** people who paid early for Josh Puckett’s course decorated and signed a library card. They saw the same card when the course opened. We have no data on its effect.
 
-[Watch Dot’s introduction](https://60fps.design/shots/dot-onboarding) · [See the letter step by step](https://diklein.com/writing/on-the-design-of-dot#write-a-short-letter)
+**Source:** [Josh Puckett on Interface Craft · 01:31](https://www.youtube.com/watch?v=wym3V9FycTk&t=91s), [Designing the card · 14:12](https://www.youtube.com/watch?v=wym3V9FycTk&t=852s)
 
-**Remix’s take** A letter can make an introduction feel special. Writing one for every exchange could soon feel like a chore.
+### Save special animations for moments that happen once
 
-**Try** rehearsing the same flourish once and then ten times in a row. If it feels like a toll by the tenth use, reserve it for a meaningful transition. Check that people still know how to proceed on the first encounter.
+**Use when:** you want to add a playful or elaborate interaction.
 
-### Give the tool people touch most a recognizable identity
+**Do:** use it for a first meeting or a big milestone. Keep daily actions plain. Repeat the interaction ten times in a row, and if it annoys you by the tenth, use it less.
 
-**Source summary** Wen describes an early FigJam that looked much like Figma with a different accent color. The team introduced a playful, tactile toolbar close to launch. Wen also described the challenge of designing consistent additions. [Jenny Wen on FigJam · 12:47](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=767s)
+**Why:** a surprise is fun once and slow the tenth time.
 
-**Remix’s take** A distinctive toolbar gives people something to recognize even when the logo is out of sight.
+**Example:** in Dot, an AI companion, people introduce themselves by writing and sending a letter. After that they use ordinary chat. See [Dot’s introduction](https://60fps.design/shots/dot-onboarding) and [the letter step by step](https://diklein.com/writing/on-the-design-of-dot#write-a-short-letter).
 
-**Try** putting personality into one frequently handled object. Remove the logo and watch a newcomer choose a tool. Keep familiar cues if the new treatment makes the object harder to identify.
+**Source:** [Jason Yuan on Dot · 23:55](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1435s), [Choosing novelty · 31:14](https://www.youtube.com/watch?v=heiQlxjQ7qs&t=1874s)
 
-### Check who gets credit for a memorable campaign
+### Put the brand’s personality in the part people use most
 
-**Source summary** After other designers copied the theater’s style, Scher changed its typography each season while keeping the logo. In her account, people could remember a hit play and forget which theater produced it. [Paula Scher · The Interval, The Public Theater and Topdog/Underdog](https://www.theintervalny.com/interviews/2017/10/the-woman-behind-the-images-paula-scher-on-creating-brand-identities-for-new-yorks-cultural-institutions/)
+**Use when:** a product looks like its competitors, or like another product from the same company.
 
-**Remix’s take** People might remember an ad well enough to describe it and still buy from the wrong business.
+**Do:** pick one thing people use all the time, such as the toolbar, and make it distinctive. Hide the logo and check that a newcomer still knows how to use it.
 
-**Try** showing six campaign pieces together, then mixing a seventh into a set of competitors’ posts. Ask which came from the same business and what gave it away. Repeat with a different offer. Matching the same photograph says little about brand recognition.
+**Why:** people see that part far more often than the logo.
 
-### Find an identity in a familiar practice
+**Skip if:** the new look makes the tool harder to recognize. Keep the familiar icons and shapes.
 
-**Source summary** Bierut sat in on editorial meetings and learned how attached staff were to their old offices. Signs for the new building drew on the newspaper’s photographic archive. [Michael Bierut · Fast Company, New York Times signs and the page-one meeting](https://www.fastcompany.com/3052076/michael-bierut-on-how-graphic-design-can-accomplish-close-to-anything)
+**Example:** early FigJam looked like Figma with a different accent color. Close to launch, the team gave it a playful toolbar. They also found it hard to keep later additions consistent with it.
 
-**Remix’s take** A habit that people inside a business take for granted may give customers something distinctive to recognize.
+**Source:** [Jenny Wen on FigJam · 12:47](https://www.youtube.com/watch?v=kPQgWd0QCY0&t=767s)
 
-**Try** asking a potter to show how they sign a finished piece. With permission, try the maker’s mark on a campaign beside a generic handmade treatment. Check whether anyone recognizes it at phone size before making it a recurring signature.
+### Check that people remember the brand, not only the ad
 
-### Put unusual care into one detail a client will notice
+**Use when:** a campaign is memorable, or competitors copy your style.
 
-**Source summary** For the Collins site, Schwaibold’s studio built a shelf of case studies whose books bounce and settle on each other. He laid it out in Figma and a developer worked on the bounce. Asked why one interaction deserved a person’s dedicated time, he said clients of a branding studio look for such details. They take them as a sign of the care their own project would get. He also called it a way to show off craft. [Marvin Schwaibold · 9:35](https://www.youtube.com/watch?v=eojywvxqoLc&t=575s) [Marvin Schwaibold · 10:02](https://www.youtube.com/watch?v=eojywvxqoLc&t=602s) [Marvin Schwaibold · 10:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=645s) [Marvin Schwaibold · 11:16](https://www.youtube.com/watch?v=eojywvxqoLc&t=676s)
+**Do:** show people one of your ads mixed in with competitors’ ads. Ask which business made it and how they can tell. Keep whatever gave it away in every ad.
 
-**Remix’s take** A detail can work as evidence. For a company that sells craft, one finished moment tells a prospect more than a claim about quality. This is the maker’s view of his own work. He gave no client’s account of it.
+**Why:** people can remember an ad well and still buy from someone else.
 
-**Try** picking one moment a prospective client is sure to touch. Finish it far beyond what the task requires. Ask new clients what they remember from the site. Watch whether the detail slows anyone down.
+**Example:** Paula Scher found that people remembered a hit play and forgot that The Public Theater made it. When others copied the theater’s style, Scher changed the lettering every season and kept the logo.
 
-### Let one animation explain what the product does
+**Source:** [Paula Scher · The Interval, The Public Theater and Topdog/Underdog](https://www.theintervalny.com/interviews/2017/10/the-woman-behind-the-images-paula-scher-on-creating-brand-identities-for-new-yorks-cultural-institutions/)
 
-**Source summary** Reviewing a site full of small generated illustrations, Schwaibold recalled work for Gemini. Strands that stood for the model’s abilities came together into a helix, thinned to a line and became the name. He said that one piece of motion explained the model and stayed in his memory. He suggested hiring an illustrator who specializes in information graphics, so the explanation could become part of the identity. On another site he said a similar braided animation lost its effect when it was repeated behind many cards. [Marvin Schwaibold · 39:03](https://www.youtube.com/watch?v=eojywvxqoLc&t=2343s) [Marvin Schwaibold · 39:31](https://www.youtube.com/watch?v=eojywvxqoLc&t=2371s) [Marvin Schwaibold · 39:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=2390s) [Marvin Schwaibold · 47:43](https://www.youtube.com/watch?v=eojywvxqoLc&t=2863s)
+### Build the brand from something the staff already do
 
-**Remix’s take** An image that explains the product can become the thing people remember the brand by. Many decorative images explain nothing and compete with each other. Repeating the one good image spends it. He recalled the Gemini work from memory and gave no result for it.
+**Use when:** a brand needs its own look and generic ideas aren’t working.
 
-**Try** replacing a set of decorative illustrations with one animation that shows how the product works. Use it once. Ask people a day later what the product does and what they remember seeing.
+**Do:** spend time with the people who do the work. Look for a habit, tool or archive that only they have, and use it in the design. Check that it can be recognized at phone size.
 
-### Write to the first customers yourself
+**Why:** staff stop noticing their own habits, but customers may find them distinctive.
 
-**Source summary** John said that for his own clothing line, which he described as close to merchandise, his wife emailed every one of the first thousand customers. Before the second release they wrote to all of them again and offered an early order at a discount. He said the aim was to learn who the buyers were, what they were into, whether they liked the product and what sizes they wanted. He said people ask how to do this with AI, and that doing so defeats the point. Earlier he described a womenswear brand he worked on. Its team used to look up every customer by hand, because about one in eight was an influencer. A tool now does that lookup. [Oren John · 29:26](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=1766s) [Oren John · 35:34](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2134s) [Oren John · 36:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2162s)
+**Skip if:** customers can’t tell what it is without an explanation.
 
-**Remix’s take** Finding out who a customer is can be handed to a tool. The message is the part the customer sees. A small brand can still write a thousand of them, and a large one cannot. This is his account of his own businesses. He gave no reply rates.
+**Example:** Michael Bierut sat in on editorial meetings at The New York Times. The signs for its new building used the newspaper’s own photo archive.
 
-**Try** writing by hand to the next fifty customers with one question about why they bought. Send fifty others the usual automated message. Compare how many reply and what you learn from the answers. Stop if the answers repeat and nobody writes back.
+**Source:** [Michael Bierut · Fast Company, New York Times signs and the page-one meeting](https://www.fastcompany.com/3052076/michael-bierut-on-how-graphic-design-can-accomplish-close-to-anything)
+
+### Polish one detail far more than the rest
+
+**Use when:** a site has to prove that a company does careful work, such as a studio’s own site.
+
+**Do:** pick one moment every visitor will touch. Finish it far beyond what is needed. Make sure it doesn’t slow anyone down.
+
+**Why:** visitors can see the care for themselves. A sentence about quality only claims it.
+
+**Skip if:** people come for a quick task and the detail gets in their way.
+
+**Example:** on the site for Collins, a branding studio, Marvin Schwaibold’s team built a shelf of case studies whose books bounce and settle against each other. Schwaibold says clients look for details like that. That is the maker’s view, not a client’s.
+
+**Source:** [Marvin Schwaibold · 9:35](https://www.youtube.com/watch?v=eojywvxqoLc&t=575s), [10:02](https://www.youtube.com/watch?v=eojywvxqoLc&t=602s), [10:45](https://www.youtube.com/watch?v=eojywvxqoLc&t=645s), [11:16](https://www.youtube.com/watch?v=eojywvxqoLc&t=676s)
+
+### Replace decorative pictures with one animation that explains the product
+
+**Use when:** a site has many small illustrations and visitors still don’t know what the product does.
+
+**Do:** make one animation that shows how it works. Use it once. A day later, ask people what the product does and what they remember.
+
+**Why:** a picture that explains something is easier to remember. Many decorative ones compete with each other.
+
+**Example:** in Marvin Schwaibold’s work for Gemini, strands for each ability joined into one line that became the name. On another site, a similar animation lost its effect because it repeated behind many cards. Schwaibold gave no results.
+
+**Source:** [Marvin Schwaibold · 39:03](https://www.youtube.com/watch?v=eojywvxqoLc&t=2343s), [39:31](https://www.youtube.com/watch?v=eojywvxqoLc&t=2371s), [39:50](https://www.youtube.com/watch?v=eojywvxqoLc&t=2390s), [47:43](https://www.youtube.com/watch?v=eojywvxqoLc&t=2863s)
+
+### Write to your first customers by hand
+
+**Use when:** a brand is small enough for one person to email every customer.
+
+**Do:** send each customer a personal message with one question about why they bought. Use tools to look people up, but write the message yourself.
+
+**Why:** you learn who buys and what they want. An automated message loses the personal part.
+
+**Skip if:** the answers start to repeat or nobody replies.
+
+**Example:** Oren John’s wife emailed each of the first thousand customers of their clothing line. They wrote again before the second release, with an early order at a discount. John gave no reply rates.
+
+**Source:** [Oren John · 29:26](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=1766s), [35:34](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2134s), [36:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=2162s)
 
 ## Library: reach
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Give each city its own account and its own faces
+### Give each city its own social account with local people
 
-**Source summary** John described Derschutze, a clothing brand whose content is skits about people who love clothes, made with the founder and a few recurring creators. He said it runs separate accounts by region. The London account has different creators making London content, and a New York one was starting alongside the store there. His reason was that platforms show people content from where they live, so a local account sends people to the local store. [Oren John · 16:10](https://www.youtube.com/watch?v=k8R8d0xWskk&t=970s) [Oren John · 16:40](https://www.youtube.com/watch?v=k8R8d0xWskk&t=1000s)
+**Use when:** a brand has stores or customers in more than one city and a content format that already works.
 
-**Remix’s take** A format that works can travel while the people and places in it stay local. This is an outside observer’s reading of the accounts. He gave no sales or follower figures, and the brand’s own reasons are not in the video.
+**Do:** keep the format, but film it in the second city with people who live there. Post it from a separate account for a month. Compare how many viewers are from that city.
 
-**Try** filming one format that already works again with someone who lives in the second city, in places locals would recognize. Run it from a separate account for a month. Compare how many viewers are in that city with the same format posted from the main account. Fold it back if the local account cannot be fed every week.
+**Why:** social platforms often show people content from where they live, so a local account can bring people to the local store.
 
-### Pay for reach when the product is too plain to spread
+**Skip if:** you can’t make enough local content every week.
 
-**Source summary** John said Elwood’s unpaid posts mostly do poorly and its best content runs as paid ads. In his account the company makes videos such as an outfit walk-through to work as ads, then runs many variations of one concept. He tied this to the product. The clothes are basics meant to go with what a customer already owns, and he said basics are hard to make go viral. He added that the company counts on customers coming back for new colors. [Oren John · 4:17](https://www.youtube.com/watch?v=k8R8d0xWskk&t=257s) [Oren John · 4:51](https://www.youtube.com/watch?v=k8R8d0xWskk&t=291s) [Oren John · 5:45](https://www.youtube.com/watch?v=k8R8d0xWskk&t=345s) [Oren John · 6:02](https://www.youtube.com/watch?v=k8R8d0xWskk&t=362s)
+**Example:** the clothing brand Derschutze runs a London account with its own creators and was starting one for New York. That is Oren John’s view from outside the company, with no sales or follower numbers.
 
-**Remix’s take** Some products give people nothing to pass along. Chasing shares for them uses up effort that could go into showing the product clearly to a likely buyer. John inferred this from the public accounts and their like counts. He cited nobody at the company.
+**Source:** [Oren John · 16:10](https://www.youtube.com/watch?v=k8R8d0xWskk&t=970s), [16:40](https://www.youtube.com/watch?v=k8R8d0xWskk&t=1000s)
 
-**Try** sorting products into those a stranger would send to a friend and those they would not. For the second group, stop judging posts by shares. Make one clear demonstration, pay to show it to likely buyers and count repeat orders. If a plain product does spread unpaid, move it to the first group.
+### Pay for ads when the product is too plain to go viral
 
-### Film it so the voice can be replaced
+**Use when:** you sell something useful but ordinary, such as basic clothes, and your posts get few shares.
 
-**Source summary** John said that at Gel Blaster his team filmed from the player’s point of view with a phone on a neck rig, so viewers saw hands and the toy. That footage could take a voiceover in any language. They made English and Spanish versions. He said the Spanish TikTok account grew far larger than the US one, because little was being made in Spanish at the time. He described doing the same in beauty, where people with different looks remake a script that worked. [Oren John · 1:13:54](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4434s) [Oren John · 1:14:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4442s) [Oren John · 1:14:51](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4491s)
+**Do:** make one clear video that shows the product in use. Pay to show it to likely buyers, then try variations. Judge it by repeat orders, not shares.
 
-**Remix’s take** Keeping the speaker’s face out of the shot turns one recording into several. It can also open an audience that few others are making things for. This is his account of his own past work. He gave no numbers.
+**Why:** people rarely share a plain T-shirt, however good the post is.
 
-**Try** recording a demonstration with no face and no words on screen. Add narration in two languages. Post both and compare how many people watch to the end. If viewers say they miss seeing a person, test one version with a local presenter.
+**Skip if:** a post spreads without paying. Then make more like it.
+
+**Example:** Oren John says the clothing brand Elwood gets little from unpaid posts and runs its best videos as ads. John worked this out from public accounts and didn’t talk to the company.
+
+**Source:** [Oren John · 4:17](https://www.youtube.com/watch?v=k8R8d0xWskk&t=257s), [4:51](https://www.youtube.com/watch?v=k8R8d0xWskk&t=291s), [5:45](https://www.youtube.com/watch?v=k8R8d0xWskk&t=345s), [6:02](https://www.youtube.com/watch?v=k8R8d0xWskk&t=362s)
+
+### Film hands, not faces, so you can change the language
+
+**Use when:** you want to use one product video in several languages.
+
+**Do:** film from the user’s point of view, with no face and no words on screen. Record a voiceover for each language.
+
+**Why:** nobody’s lips have to match the words, so one recording can serve every language. Some languages also have less competition.
+
+**Skip if:** viewers say they miss seeing a person. Then try a local presenter.
+
+**Example:** Gel Blaster, a toy brand, filmed the player’s hands with a phone on a neck mount and made English and Spanish versions. Oren John, who worked there, says the Spanish TikTok account grew far larger than the US one, but gave no numbers.
+
+**Source:** [Oren John · 1:13:54](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4434s), [1:14:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4442s), [1:14:51](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4491s)
 
 ## Library: systems
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Automate the repeatable adaptation
+### Automate resizing only after the layout is settled
 
-**Source summary** Evil Rabbit described how repeated resizing held up work at Vercel. Once the billboard grid settled, a tool adapted graphics to different placements. Designers took on the work of maintaining it. [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
+**Use when:** a team makes the same graphic in many sizes.
 
-**Remix’s take** Once the layout is predictable, the cost of handling exceptions may determine whether automation pays off.
+**Do:** design the widest and narrowest sizes by hand. If both work, let a tool make the sizes in between. Track how often someone has to fix its output.
 
-**Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
+**Why:** resizing by hand is slow, but automating an unsettled layout creates constant fixes.
 
-### Build a campaign on a pairing with one part to swap
+**Skip if:** each size needs its own art direction.
 
-**Source summary** Murray described LEGO ads that pair a few bricks with the shadow of something else, such as a boat or a dinosaur. He counts a visual idea as a device when endless subjects could be slotted into it. His other example was a Twitter campaign from before the rename. It paired the hashtag with a different person or image each time. He said examples like these rest on two or three standout ingredients and called for restraint. [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s) [Jason Murray · 12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s) [Jason Murray · 13:33](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=813s) [Jason Murray · 14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s) [Jason Murray · 14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+**Example:** at Vercel, resizing slowed the team down. Once the billboard layout was settled, a tool adapted graphics to each placement. Designers then had to maintain the tool.
 
-**Remix’s take** A pairing with one fixed part and one part that changes lets a team make the tenth ad without a new idea. The fixed part keeps the series recognizable. These are Murray’s readings of finished ads. He did not work on them and gave no results.
+**Source:** [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
 
-**Try** writing the pairing as a sentence with one blank. Fill the blank ten times before making anything. If you run out by the fifth, or the later ones need a caption to make sense, treat the idea as a single ad.
+### Build a campaign where only one part changes
 
-### Name the off-limits topics and skip review for the rest
+**Use when:** you need many ads that clearly belong together.
 
-**Source summary** John was hired to make a series of videos for Cash App. He said the company had decided it needed more room in what creators could say, including on harder subjects, and that it did not approve his videos the way it approved the rest. He then described the arrangement in general terms. The usual standard runs through legal review. Under a second standard a few named topics are off limits and the rest skips that review. A set amount of content, a group of creators or one campaign works under the second set of rules. He said everyone then knows where the goalposts are. [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s) [Oren John · 1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s) [Oren John · 1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)
+**Do:** write the idea as a sentence with one blank. Fill the blank ten times before you make anything. Keep the rest the same in every ad.
 
-**Remix’s take** A short list of things never to do can replace a check on everything else. People move faster when the limit is stated before the work starts. This is a hired creator’s account of a client’s rules, and part of it is his general description of such a system. The company’s own description is not in the interview, and he gave no figures for how the videos did.
+**Why:** the fixed part makes the series recognizable. The blank gives you the next ad without a new idea.
 
-**Try** writing down the three things a reviewer most often blocks. Let one small team publish without review as long as they stay clear of those three. Review a sample afterwards. Return to full review if the sample turns up a problem the list did not name.
+**Skip if:** you run out by the fifth try. Then it is one good ad, not a campaign.
+
+**Example:** LEGO ads show a few bricks with the shadow of something else, such as a boat or a dinosaur. Jason Murray uses them to explain the idea. Murray didn’t work on them and gave no results.
+
+**Source:** [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s), [12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s), [13:33](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=813s), [14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s), [14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+
+### List what is off limits and skip approval for everything else
+
+**Use when:** reviews slow down a team or a group of creators.
+
+**Do:** write down the few things reviewers block most. Let one small group publish without approval if they avoid those. Check a sample afterwards.
+
+**Why:** people work faster when they know the limits before they start.
+
+**Skip if:** a mistake would be illegal, dangerous or hard to take back. Then keep the full review.
+
+**Example:** Oren John made videos for Cash App and says the company didn’t approve them the way it approved its other content. John then described this kind of system in general. The company’s own side isn’t in the interview.
+
+**Source:** [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s), [1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s), [1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)
 
 ## Library: unexpected
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Break one of your own taste preferences
+### Try one version in a style you don’t like
 
-**Source summary** Allen liked spare monochrome graphics. While playing with Blender with his kids, he made a colorful monster skin with eyes and a tongue. His children preferred that version. [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
+**Use when:** all your options look like your usual style.
 
-**Remix’s take** A designer’s favorite visual style can narrow the options before anyone else gets a say.
+**Do:** make one version you would normally reject on taste. Keep the task the same. Show it to the people who will use it.
 
-**Try** one version you would normally reject on taste alone. Keep the task intact. Check whether the people who will use it prefer it and can still read it. One family’s preference may be different from your audience’s.
+**Why:** your taste removes options before anyone else sees them.
 
-### Put the message on something the audience already handles
+**Example:** Andy Allen likes simple black-and-white graphics. While playing in a 3D tool with their kids, Allen made a colorful monster skin with eyes and a tongue, and the kids preferred it. That is one family, so check with your own audience.
 
-**Source summary** Murray showed a student’s speculative campaign for a travel company. Her idea was to reveal the hidden cost of waiting by making the passage of time hard to ignore. She printed the excuses people give for traveling later, such as after retiring or after making more money, on boarding passes. Murray called the passes the one clear ingredient and said the choice looks simple once it is made. He added that an art director looks for an ingredient that can run through every placement, ideally one that works in an outdoor ad and at an event. [Jason Murray · 19:31](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1171s) [Jason Murray · 19:59](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1199s) [Jason Murray · 20:10](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1210s) [Jason Murray · 20:34](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1234s) [Jason Murray · 21:05](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1265s) [Jason Murray · 21:30](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1290s)
+**Source:** [Andy Allen · 20:55](https://www.dive.club/deep-dives/andy-allen)
 
-**Remix’s take** An object people already handle brings its own meaning. A boarding pass says a trip is booked, so an excuse printed on one reads as a trip that never happened. This was portfolio work. Murray gave no audience response to it.
+### Put the message on an object people already use
 
-**Try** listing what a customer holds or sees while doing the thing your message is about, such as a receipt, a ticket or a calendar invitation. Put the line on one of them. Make a plain headline over a photo for comparison. Show each for a few seconds and ask what it was about. Keep the headline if people take the object for a gimmick or miss the point.
+**Use when:** a plain headline doesn’t make people feel the message.
+
+**Do:** list what people hold while doing the thing you are talking about, such as a ticket, a receipt or a calendar. Put the message on one. Show it for a few seconds and ask what it means.
+
+**Why:** a familiar object already has a meaning, so you need fewer words.
+
+**Skip if:** people notice the object and miss the point. Then use the plain headline.
+
+**Example:** a student’s idea for a travel company printed excuses for traveling later, such as “after I retire”, on boarding passes. Jason Murray showed it as a good example. It was portfolio work, not a real campaign.
+
+**Source:** [Jason Murray · 19:31](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1171s), [19:59](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1199s), [20:10](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1210s), [20:34](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1234s), [21:05](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1265s), [21:30](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=1290s)
 
 ## Library: voice
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-### Give an ordinary word several visible meanings
+### Answer a vague word with three different pictures
 
-**Source summary** Kumar saw people stitch together technical prompt terms they barely understood. Luma’s Brainstorm could take a red kitchen in different directions and let a person follow the color into brick or terracotta. [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)
+**Use when:** someone asks AI for something like “calmer” or “warmer”.
 
-**Remix’s take** A few visible alternatives can help someone explain what they meant by a word like “calmer.”
+**Do:** show three versions that read the word differently, such as more space, slower motion or softer contrast. Let them pick one and continue from it.
 
-**Try** interpreting “calmer” through spacing, motion and contrast in three distinct drafts. Let the person pick a detail for the next pass. If every draft feels alike, the person still has to supply all the vocabulary.
+**Why:** people know what they mean when they see it. They shouldn’t need to learn technical terms.
+
+**Skip if:** the three versions look alike. Then the choice doesn’t help.
+
+**Example:** Tuhin Kumar saw people paste together technical prompt words they barely understood. Luma’s Brainstorm could take a “red kitchen” in several directions, such as brick or terracotta.
+
+**Source:** [Tuhin Kumar · 10:44–14:52](https://www.dive.club/deep-dives/tuhin-kumar)

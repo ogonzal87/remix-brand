@@ -123,9 +123,9 @@ def instructions():
     # Only public material from this checkout. No installed profiles or personal digests.
     skill = (ROOT / "skills/remix-brand/SKILL.md").read_text(encoding="utf-8")
     notes = library.read_library("standard")
-    relevant = ["character/check-who-gets-credit-for-a-memorable-campaign",
-                "voice/give-an-ordinary-word-several-visible-meanings",
-                "unexpected/break-one-of-your-own-taste-preferences"]
+    relevant = ["character/check-that-people-remember-the-brand-not-only-the-ad",
+                "voice/answer-a-vague-word-with-three-different-pictures",
+                "unexpected/try-one-version-in-a-style-you-dont-like"]
     passages = "\n\n".join(notes[key].body for key in relevant)
     return f"""You are the visual designer in Remix Brand Studio. Use this bundled Brand skill.
 {skill}
