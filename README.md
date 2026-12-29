@@ -14,7 +14,7 @@ Remix Brand is two skills and a library of notes. A skill is a plain text file o
 2. **Bring a brief.** Type “Use remix-brand” and describe the audience, the message and what the brand must keep.
 3. **Get directions.** Remix Brand starts from the simplest credible execution, then describes distinct visual ideas for the same message in plain language. It recommends one, makes the trade-off concrete and asks you one question.
 4. **Riff and test.** Answer the question or push back. Ask it to take the strongest piece into a different format, or to try a much longer headline or a missing photo, and see where the direction breaks.
-5. **Add your own notes.** Give `remix-brand-distill` an interview or article you saved. It extracts the decisions worth reusing and saves them to a private library on your computer.
+5. **Add your own notes.** Give `remix-brand-distill` an interview or article you saved. It lists the decisions worth reusing, you pick the ones you want, and it saves those to a private library on your computer.
 
 ## Set up
 
@@ -114,7 +114,7 @@ This is for maintainers. Ask Distill to publish, from a git clone of this reposi
 
 > Use remix-brand-distill. Read the attached clip and publish the brand decisions to the shared library.
 
-Distill writes each decision in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to another Remix library, Distill says so and continues there when you have a clone of it.
+Distill first lists the notes in the chat, numbered, and waits for you to pick. It writes only your picks in the shared format, updates the index, rebuilds the chat file, runs the tests and opens a pull request. Nothing reaches the main branch until you merge it. If a decision belongs to another Remix library, Distill says so and continues there when you have a clone of it.
 
 ## Where things live
 
