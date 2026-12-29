@@ -2,26 +2,44 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Automate the repeatable adaptation
+## Automate resizing only after the layout is settled
 
-**Source summary** Evil Rabbit described how repeated resizing held up work at Vercel. Once the billboard grid settled, a tool adapted graphics to different placements. Designers took on the work of maintaining it. [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
+**Use when:** a team makes the same graphic in many sizes.
 
-**Remix’s take** Once the layout is predictable, the cost of handling exceptions may determine whether automation pays off.
+**Do:** design the widest and narrowest sizes by hand. If both work, let a tool make the sizes in between. Track how often someone has to fix its output.
 
-**Try** the widest and narrowest formats first. If both retain the hierarchy, automate the middle. Track ongoing fixes. Frequent art direction at each size can erase the time saved.
+**Why:** resizing by hand is slow, but automating an unsettled layout creates constant fixes.
 
-## Build a campaign on a pairing with one part to swap
+**Skip if:** each size needs its own art direction.
 
-**Source summary** Murray described LEGO ads that pair a few bricks with the shadow of something else, such as a boat or a dinosaur. He counts a visual idea as a device when endless subjects could be slotted into it. His other example was a Twitter campaign from before the rename. It paired the hashtag with a different person or image each time. He said examples like these rest on two or three standout ingredients and called for restraint. [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s) [Jason Murray · 12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s) [Jason Murray · 13:33](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=813s) [Jason Murray · 14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s) [Jason Murray · 14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+**Example:** at Vercel, resizing slowed the team down. Once the billboard layout was settled, a tool adapted graphics to each placement. Designers then had to maintain the tool.
 
-**Remix’s take** A pairing with one fixed part and one part that changes lets a team make the tenth ad without a new idea. The fixed part keeps the series recognizable. These are Murray’s readings of finished ads. He did not work on them and gave no results.
+**Source:** [Evil Rabbit · 26:52–30:00](https://www.dive.club/deep-dives/evil-rabbit)
 
-**Try** writing the pairing as a sentence with one blank. Fill the blank ten times before making anything. If you run out by the fifth, or the later ones need a caption to make sense, treat the idea as a single ad.
+## Build a campaign where only one part changes
 
-## Name the off-limits topics and skip review for the rest
+**Use when:** you need many ads that clearly belong together.
 
-**Source summary** John was hired to make a series of videos for Cash App. He said the company had decided it needed more room in what creators could say, including on harder subjects, and that it did not approve his videos the way it approved the rest. He then described the arrangement in general terms. The usual standard runs through legal review. Under a second standard a few named topics are off limits and the rest skips that review. A set amount of content, a group of creators or one campaign works under the second set of rules. He said everyone then knows where the goalposts are. [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s) [Oren John · 1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s) [Oren John · 1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)
+**Do:** write the idea as a sentence with one blank. Fill the blank ten times before you make anything. Keep the rest the same in every ad.
 
-**Remix’s take** A short list of things never to do can replace a check on everything else. People move faster when the limit is stated before the work starts. This is a hired creator’s account of a client’s rules, and part of it is his general description of such a system. The company’s own description is not in the interview, and he gave no figures for how the videos did.
+**Why:** the fixed part makes the series recognizable. The blank gives you the next ad without a new idea.
 
-**Try** writing down the three things a reviewer most often blocks. Let one small team publish without review as long as they stay clear of those three. Review a sample afterwards. Return to full review if the sample turns up a problem the list did not name.
+**Skip if:** you run out by the fifth try. Then it is one good ad, not a campaign.
+
+**Example:** LEGO ads show a few bricks with the shadow of something else, such as a boat or a dinosaur. Jason Murray uses them to explain the idea. Murray didn’t work on them and gave no results.
+
+**Source:** [Jason Murray · 11:49](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=709s), [12:17](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=737s), [13:33](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=813s), [14:00](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=840s), [14:50](https://www.youtube.com/watch?v=O_B_Ei5o1k4&t=890s)
+
+## List what is off limits and skip approval for everything else
+
+**Use when:** reviews slow down a team or a group of creators.
+
+**Do:** write down the few things reviewers block most. Let one small group publish without approval if they avoid those. Check a sample afterwards.
+
+**Why:** people work faster when they know the limits before they start.
+
+**Skip if:** a mistake would be illegal, dangerous or hard to take back. Then keep the full review.
+
+**Example:** Oren John made videos for Cash App and says the company didn’t approve them the way it approved its other content. John then described this kind of system in general. The company’s own side isn’t in the interview.
+
+**Source:** [Oren John · 1:04:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3886s), [1:05:15](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3915s), [1:05:46](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=3946s)

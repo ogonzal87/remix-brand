@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ("remix-brand", "remix-brand-distill")
 TOOL = "brand-studio"
 COUNT = len(json.loads((ROOT/"library/decisions/disciplines.json").read_text(encoding="utf-8")))
-ID = "character/find-an-identity-in-a-familiar-practice"
+ID = "character/build-the-brand-from-something-the-staff-already-do"
+OLD_ID = "character/find-an-identity-in-a-familiar-practice"
 CLIP = "# Counter service\nhttps://example.org/window\n## Queue\nGuests can see the tray.\n"
 DRAFT = f"""---
 clip: "test clip.md"
@@ -40,7 +41,7 @@ sha256: "{sha256(CLIP.encode()).hexdigest()}"
 
 **Try** making queue progress visible.
 
-**Compare** {ID} — Repair a delay if visibility alone fails.
+**Compare** {OLD_ID} — Repair a delay if visibility alone fails.
 """
 
 
@@ -109,6 +110,9 @@ class Install(unittest.TestCase):
         ids = {line.split(" | ")[0] for line in public}
         tags = json.loads((self.root/"library/decisions/disciplines.json").read_text())
         self.assertEqual(ids, set(tags))
+        renamed = json.loads((self.root/"library/decisions/renamed.json").read_text())
+        self.assertLessEqual(set(renamed.values()), ids)
+        self.assertEqual(self.lookup("show", OLD_ID), self.lookup("show", ID))
         self.assertIn("Bierut", self.lookup("show", ID))
         self.assertIn("[shared]", self.lookup("find", "campaign"))
         self.assertEqual(self.lookup("index"), self.run_script(
@@ -144,7 +148,7 @@ class Install(unittest.TestCase):
     def test_invalid_imports_and_duplicates_leave_files_unchanged(self):
         self.install("--personal")
         self.lookup("add", self.clip, "-", "--standard", stdin=DRAFT, ok=False)
-        for bad in (DRAFT.replace("Queue]", "Missing]"), DRAFT.replace(ID, "unknown"),
+        for bad in (DRAFT.replace("Queue]", "Missing]"), DRAFT.replace(OLD_ID, "unknown"),
                     DRAFT.replace("window#queue", "wrong#queue"),
                     DRAFT.replace("**Tags**", "**Bad**"), ""):
             self.lookup("add", self.clip, "-", stdin=bad, ok=False)

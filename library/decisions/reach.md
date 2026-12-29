@@ -2,26 +2,44 @@
 
 These notes paraphrase published accounts. Timestamps refer to transcripts. We did not verify video playback.
 
-## Give each city its own account and its own faces
+## Give each city its own social account with local people
 
-**Source summary** John described Derschutze, a clothing brand whose content is skits about people who love clothes, made with the founder and a few recurring creators. He said it runs separate accounts by region. The London account has different creators making London content, and a New York one was starting alongside the store there. His reason was that platforms show people content from where they live, so a local account sends people to the local store. [Oren John · 16:10](https://www.youtube.com/watch?v=k8R8d0xWskk&t=970s) [Oren John · 16:40](https://www.youtube.com/watch?v=k8R8d0xWskk&t=1000s)
+**Use when:** a brand has stores or customers in more than one city and a content format that already works.
 
-**Remix’s take** A format that works can travel while the people and places in it stay local. This is an outside observer’s reading of the accounts. He gave no sales or follower figures, and the brand’s own reasons are not in the video.
+**Do:** keep the format, but film it in the second city with people who live there. Post it from a separate account for a month. Compare how many viewers are from that city.
 
-**Try** filming one format that already works again with someone who lives in the second city, in places locals would recognize. Run it from a separate account for a month. Compare how many viewers are in that city with the same format posted from the main account. Fold it back if the local account cannot be fed every week.
+**Why:** social platforms often show people content from where they live, so a local account can bring people to the local store.
 
-## Pay for reach when the product is too plain to spread
+**Skip if:** you can’t make enough local content every week.
 
-**Source summary** John said Elwood’s unpaid posts mostly do poorly and its best content runs as paid ads. In his account the company makes videos such as an outfit walk-through to work as ads, then runs many variations of one concept. He tied this to the product. The clothes are basics meant to go with what a customer already owns, and he said basics are hard to make go viral. He added that the company counts on customers coming back for new colors. [Oren John · 4:17](https://www.youtube.com/watch?v=k8R8d0xWskk&t=257s) [Oren John · 4:51](https://www.youtube.com/watch?v=k8R8d0xWskk&t=291s) [Oren John · 5:45](https://www.youtube.com/watch?v=k8R8d0xWskk&t=345s) [Oren John · 6:02](https://www.youtube.com/watch?v=k8R8d0xWskk&t=362s)
+**Example:** the clothing brand Derschutze runs a London account with its own creators and was starting one for New York. That is Oren John’s view from outside the company, with no sales or follower numbers.
 
-**Remix’s take** Some products give people nothing to pass along. Chasing shares for them uses up effort that could go into showing the product clearly to a likely buyer. John inferred this from the public accounts and their like counts. He cited nobody at the company.
+**Source:** [Oren John · 16:10](https://www.youtube.com/watch?v=k8R8d0xWskk&t=970s), [16:40](https://www.youtube.com/watch?v=k8R8d0xWskk&t=1000s)
 
-**Try** sorting products into those a stranger would send to a friend and those they would not. For the second group, stop judging posts by shares. Make one clear demonstration, pay to show it to likely buyers and count repeat orders. If a plain product does spread unpaid, move it to the first group.
+## Pay for ads when the product is too plain to go viral
 
-## Film it so the voice can be replaced
+**Use when:** you sell something useful but ordinary, such as basic clothes, and your posts get few shares.
 
-**Source summary** John said that at Gel Blaster his team filmed from the player’s point of view with a phone on a neck rig, so viewers saw hands and the toy. That footage could take a voiceover in any language. They made English and Spanish versions. He said the Spanish TikTok account grew far larger than the US one, because little was being made in Spanish at the time. He described doing the same in beauty, where people with different looks remake a script that worked. [Oren John · 1:13:54](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4434s) [Oren John · 1:14:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4442s) [Oren John · 1:14:51](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4491s)
+**Do:** make one clear video that shows the product in use. Pay to show it to likely buyers, then try variations. Judge it by repeat orders, not shares.
 
-**Remix’s take** Keeping the speaker’s face out of the shot turns one recording into several. It can also open an audience that few others are making things for. This is his account of his own past work. He gave no numbers.
+**Why:** people rarely share a plain T-shirt, however good the post is.
 
-**Try** recording a demonstration with no face and no words on screen. Add narration in two languages. Post both and compare how many people watch to the end. If viewers say they miss seeing a person, test one version with a local presenter.
+**Skip if:** a post spreads without paying. Then make more like it.
+
+**Example:** Oren John says the clothing brand Elwood gets little from unpaid posts and runs its best videos as ads. John worked this out from public accounts and didn’t talk to the company.
+
+**Source:** [Oren John · 4:17](https://www.youtube.com/watch?v=k8R8d0xWskk&t=257s), [4:51](https://www.youtube.com/watch?v=k8R8d0xWskk&t=291s), [5:45](https://www.youtube.com/watch?v=k8R8d0xWskk&t=345s), [6:02](https://www.youtube.com/watch?v=k8R8d0xWskk&t=362s)
+
+## Film hands, not faces, so you can change the language
+
+**Use when:** you want to use one product video in several languages.
+
+**Do:** film from the user’s point of view, with no face and no words on screen. Record a voiceover for each language.
+
+**Why:** nobody’s lips have to match the words, so one recording can serve every language. Some languages also have less competition.
+
+**Skip if:** viewers say they miss seeing a person. Then try a local presenter.
+
+**Example:** Gel Blaster, a toy brand, filmed the player’s hands with a phone on a neck mount and made English and Spanish versions. Oren John, who worked there, says the Spanish TikTok account grew far larger than the US one, but gave no numbers.
+
+**Source:** [Oren John · 1:13:54](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4434s), [1:14:02](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4442s), [1:14:51](https://www.youtube.com/watch?v=nEOjyNF-fbQ&t=4491s)
